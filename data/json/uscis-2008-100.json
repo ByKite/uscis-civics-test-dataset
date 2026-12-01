@@ -1,0 +1,1303 @@
+{
+  "version": "2008",
+  "revision": "rev. 08/21",
+  "applicableFilingRule": "Form N-400 filed before 2025-10-20",
+  "officialSourceUrl": "https://www.uscis.gov/sites/default/files/document/questions-and-answers/OoC_100_Questions_2008_Civics_Test_V1.pdf",
+  "officialUpdatesUrl": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/check-for-test-updates",
+  "retrievedAt": "2026-11-28T11:26:31Z",
+  "totalQuestions": 100,
+  "questions": [
+    {
+      "number": 1,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "A: Principles of American Democracy",
+      "question": "What is the supreme law of the land?",
+      "acceptedAnswers": [
+        "the Constitution"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 2,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "A: Principles of American Democracy",
+      "question": "What does the Constitution do?",
+      "acceptedAnswers": [
+        "sets up the government",
+        "defines the government",
+        "protects basic rights of Americans"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 3,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "A: Principles of American Democracy",
+      "question": "The idea of self-government is in the first three words of the Constitution. What are these words?",
+      "acceptedAnswers": [
+        "We the People"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 4,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "A: Principles of American Democracy",
+      "question": "What is an amendment?",
+      "acceptedAnswers": [
+        "a change (to the Constitution)",
+        "an addition (to the Constitution)"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 5,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "A: Principles of American Democracy",
+      "question": "What do we call the first ten amendments to the Constitution?",
+      "acceptedAnswers": [
+        "the Bill of Rights"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 6,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "A: Principles of American Democracy",
+      "question": "What is one right or freedom from the First Amendment?",
+      "acceptedAnswers": [
+        "speech",
+        "religion",
+        "assembly",
+        "press",
+        "petition the government"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": null
+    },
+    {
+      "number": 7,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "A: Principles of American Democracy",
+      "question": "How many amendments does the Constitution have?",
+      "acceptedAnswers": [
+        "twenty-seven (27)"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 8,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "A: Principles of American Democracy",
+      "question": "What did the Declaration of Independence do?",
+      "acceptedAnswers": [
+        "announced our independence (from Great Britain)",
+        "declared our independence (from Great Britain)",
+        "said that the United States is free (from Great Britain)"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 9,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "A: Principles of American Democracy",
+      "question": "What are two rights in the Declaration of Independence?",
+      "acceptedAnswers": [
+        "life",
+        "liberty",
+        "pursuit of happiness"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 10,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "A: Principles of American Democracy",
+      "question": "What is freedom of religion?",
+      "acceptedAnswers": [
+        "You can practice any religion, or not practice a religion."
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 11,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "A: Principles of American Democracy",
+      "question": "What is the economic system in the United States?",
+      "acceptedAnswers": [
+        "capitalist economy",
+        "market economy"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": null
+    },
+    {
+      "number": 12,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "A: Principles of American Democracy",
+      "question": "What is the “rule of law”?",
+      "acceptedAnswers": [
+        "Everyone must follow the law.",
+        "Leaders must obey the law.",
+        "Government must obey the law.",
+        "No one is above the law."
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 13,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "Name one branch or part of the government.",
+      "acceptedAnswers": [
+        "Congress",
+        "legislative",
+        "President",
+        "executive",
+        "the courts",
+        "judicial"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": null
+    },
+    {
+      "number": 14,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "What stops one branch of government from becoming too powerful?",
+      "acceptedAnswers": [
+        "checks and balances",
+        "separation of powers"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 15,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "Who is in charge of the executive branch?",
+      "acceptedAnswers": [
+        "the President"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 16,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "Who makes federal laws?",
+      "acceptedAnswers": [
+        "Congress",
+        "Senate and House (of Representatives)",
+        "(U.S. or national) legislature"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 17,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "What are the two parts of the U.S. Congress?",
+      "acceptedAnswers": [
+        "the Senate and House (of Representatives)"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": null
+    },
+    {
+      "number": 18,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "How many U.S. Senators are there?",
+      "acceptedAnswers": [
+        "one hundred (100)"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 19,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "We elect a U.S. Senator for how many years?",
+      "acceptedAnswers": [
+        "six (6)"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 20,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "Who is one of your state’s U.S. Senators now?",
+      "acceptedAnswers": [
+        "Answers will vary. [District of Columbia residents and residents of U.S. territories should answer that D.C. (or the territory where the applicant lives) has no U.S. Senators.]"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": "us_senators"
+    },
+    {
+      "number": 21,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "The House of Representatives has how many voting members?",
+      "acceptedAnswers": [
+        "four hundred thirty-five (435)"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 22,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "We elect a U.S. Representative for how many years?",
+      "acceptedAnswers": [
+        "two (2)"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 23,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "Name your U.S. Representative.",
+      "acceptedAnswers": [
+        "Answers will vary. [Residents of territories with nonvoting Delegates or Resident Commissioners may provide the name of that Delegate or Commissioner. Also acceptable is any statement that the territory has no (voting) Representatives in Congress.]"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": "us_representative"
+    },
+    {
+      "number": 24,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "Who does a U.S. Senator represent?",
+      "acceptedAnswers": [
+        "all people of the state"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 25,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "Why do some states have more Representatives than other states?",
+      "acceptedAnswers": [
+        "(because of) the state’s population",
+        "(because) they have more people",
+        "(because) some states have more people"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 26,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "We elect a President for how many years?",
+      "acceptedAnswers": [
+        "four (4)"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 27,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "In what month do we vote for President?",
+      "acceptedAnswers": [
+        "November"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": null
+    },
+    {
+      "number": 28,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "What is the name of the President of the United States now?",
+      "acceptedAnswers": [
+        "Donald J. Trump",
+        "Donald Trump",
+        "Trump"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": "president",
+      "officialNote": "Visit uscis.gov/citizenship/testupdates for the name of the President of the United States."
+    },
+    {
+      "number": 29,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "What is the name of the Vice President of the United States now?",
+      "acceptedAnswers": [
+        "JD Vance",
+        "Vance"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": "vice_president",
+      "officialNote": "Visit uscis.gov/citizenship/testupdates for the name of the Vice President of the United States."
+    },
+    {
+      "number": 30,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "If the President can no longer serve, who becomes President?",
+      "acceptedAnswers": [
+        "the Vice President"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 31,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "If both the President and the Vice President can no longer serve, who becomes President?",
+      "acceptedAnswers": [
+        "the Speaker of the House"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 32,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "Who is the Commander in Chief of the military?",
+      "acceptedAnswers": [
+        "the President"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 33,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "Who signs bills to become laws?",
+      "acceptedAnswers": [
+        "the President"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 34,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "Who vetoes bills?",
+      "acceptedAnswers": [
+        "the President"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 35,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "What does the President’s Cabinet do?",
+      "acceptedAnswers": [
+        "advises the President"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 36,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "What are two Cabinet-level positions?",
+      "acceptedAnswers": [
+        "Secretary of Agriculture",
+        "Secretary of Commerce",
+        "Secretary of Defense",
+        "Secretary of Education",
+        "Secretary of Energy",
+        "Secretary of Health and Human Services",
+        "Secretary of Homeland Security",
+        "Secretary of Housing and Urban Development",
+        "Secretary of the Interior",
+        "Secretary of Labor",
+        "Secretary of State",
+        "Secretary of Transportation",
+        "Secretary of the Treasury",
+        "Secretary of Veterans Affairs",
+        "Attorney General",
+        "Vice President"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 37,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "What does the judicial branch do?",
+      "acceptedAnswers": [
+        "reviews laws",
+        "explains laws",
+        "resolves disputes (disagreements)",
+        "decides if a law goes against the Constitution"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 38,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "What is the highest court in the United States?",
+      "acceptedAnswers": [
+        "the Supreme Court"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 39,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "How many justices are on the Supreme Court?",
+      "acceptedAnswers": [
+        "nine (9)"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null,
+      "officialNote": "Visit uscis.gov/citizenship/testupdates for the number of justices on the Supreme Court."
+    },
+    {
+      "number": 40,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "Who is the Chief Justice of the United States now?",
+      "acceptedAnswers": [
+        "John Roberts",
+        "John G. Roberts, Jr."
+      ],
+      "is6520Exempt": false,
+      "dynamicField": "chief_justice",
+      "officialNote": "Visit uscis.gov/citizenship/testupdates for the name of the Chief Justice of the United States."
+    },
+    {
+      "number": 41,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "Under our Constitution, some powers belong to the federal government. What is one power of the federal government?",
+      "acceptedAnswers": [
+        "to print money",
+        "to declare war",
+        "to create an army",
+        "to make treaties"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 42,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "Under our Constitution, some powers belong to the states. What is one power of the states?",
+      "acceptedAnswers": [
+        "provide schooling and education",
+        "provide protection (police)",
+        "provide safety (fire departments)",
+        "give a driver’s license",
+        "approve zoning and land use"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 43,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "Who is the Governor of your state now?",
+      "acceptedAnswers": [
+        "Answers will vary. [District of Columbia residents should answer that D.C. does not have a Governor.]"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": "governor"
+    },
+    {
+      "number": 44,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "What is the capital of your state?",
+      "acceptedAnswers": [
+        "Answers will vary. [District of Columbia residents should answer that D.C. is not a state and does not have a capital. Residents of U.S. territories should name the capital of the territory.]"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": "state_capital"
+    },
+    {
+      "number": 45,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "What are the two major political parties in the United States?",
+      "acceptedAnswers": [
+        "Democratic and Republican"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": null
+    },
+    {
+      "number": 46,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "What is the political party of the President now?",
+      "acceptedAnswers": [
+        "Republican (Party)"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": "president_party",
+      "officialNote": "Visit uscis.gov/citizenship/testupdates for the political party of the President."
+    },
+    {
+      "number": 47,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "B: System of Government",
+      "question": "What is the name of the Speaker of the House of Representatives now?",
+      "acceptedAnswers": [
+        "Mike Johnson",
+        "Johnson",
+        "James Michael Johnson (birth name)"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": "speaker_of_house",
+      "officialNote": "Visit uscis.gov/citizenship/testupdates for the name of the Speaker of the House of Representatives."
+    },
+    {
+      "number": 48,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "C: Rights and Responsibilities",
+      "question": "There are four amendments to the Constitution about who can vote. Describe one of them.",
+      "acceptedAnswers": [
+        "Citizens eighteen (18) and older (can vote).",
+        "You don’t have to pay (a poll tax) to vote.",
+        "Any citizen can vote. (Women and men can vote.)",
+        "A male citizen of any race (can vote)."
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 49,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "C: Rights and Responsibilities",
+      "question": "What is one responsibility that is only for United States citizens?",
+      "acceptedAnswers": [
+        "serve on a jury",
+        "vote in a federal election"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": null
+    },
+    {
+      "number": 50,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "C: Rights and Responsibilities",
+      "question": "Name one right only for United States citizens.",
+      "acceptedAnswers": [
+        "vote in a federal election",
+        "run for federal office"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 51,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "C: Rights and Responsibilities",
+      "question": "What are two rights of everyone living in the United States?",
+      "acceptedAnswers": [
+        "freedom of expression",
+        "freedom of speech",
+        "freedom of assembly",
+        "freedom to petition the government",
+        "freedom of religion",
+        "the right to bear arms"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 52,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "C: Rights and Responsibilities",
+      "question": "What do we show loyalty to when we say the Pledge of Allegiance?",
+      "acceptedAnswers": [
+        "the United States",
+        "the flag"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 53,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "C: Rights and Responsibilities",
+      "question": "What is one promise you make when you become a United States citizen?",
+      "acceptedAnswers": [
+        "give up loyalty to other countries",
+        "defend the Constitution and laws of the United States",
+        "obey the laws of the United States",
+        "serve in the U.S. military (if needed)",
+        "serve (do important work for) the nation (if needed)",
+        "be loyal to the United States"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 54,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "C: Rights and Responsibilities",
+      "question": "How old do citizens have to be to vote for President?",
+      "acceptedAnswers": [
+        "eighteen (18) and older"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": null
+    },
+    {
+      "number": 55,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "C: Rights and Responsibilities",
+      "question": "What are two ways that Americans can participate in their democracy?",
+      "acceptedAnswers": [
+        "vote",
+        "join a political party",
+        "help with a campaign",
+        "join a civic group",
+        "join a community group",
+        "give an elected official your opinion on an issue",
+        "call Senators and Representatives",
+        "publicly support or oppose an issue or policy",
+        "run for office",
+        "write to a newspaper"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 56,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "C: Rights and Responsibilities",
+      "question": "When is the last day you can send in federal income tax forms?",
+      "acceptedAnswers": [
+        "April 15"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": null
+    },
+    {
+      "number": 57,
+      "category": "AMERICAN GOVERNMENT",
+      "subcategory": "C: Rights and Responsibilities",
+      "question": "When must all men register for the Selective Service?",
+      "acceptedAnswers": [
+        "at age eighteen (18)",
+        "between eighteen (18) and twenty-six (26)"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 58,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "A: Colonial Period and Independence",
+      "question": "What is one reason colonists came to America?",
+      "acceptedAnswers": [
+        "freedom",
+        "political liberty",
+        "religious freedom",
+        "economic opportunity",
+        "practice their religion",
+        "escape persecution"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 59,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "A: Colonial Period and Independence",
+      "question": "Who lived in America before the Europeans arrived?",
+      "acceptedAnswers": [
+        "American Indians",
+        "Native Americans"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 60,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "A: Colonial Period and Independence",
+      "question": "What group of people was taken to America and sold as slaves?",
+      "acceptedAnswers": [
+        "Africans",
+        "people from Africa"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 61,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "A: Colonial Period and Independence",
+      "question": "Why did the colonists fight the British?",
+      "acceptedAnswers": [
+        "because of high taxes (taxation without representation)",
+        "because the British army stayed in their houses (boarding, quartering)",
+        "because they didn’t have self-government"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 62,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "A: Colonial Period and Independence",
+      "question": "Who wrote the Declaration of Independence?",
+      "acceptedAnswers": [
+        "(Thomas) Jefferson"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 63,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "A: Colonial Period and Independence",
+      "question": "When was the Declaration of Independence adopted?",
+      "acceptedAnswers": [
+        "July 4, 1776"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 64,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "A: Colonial Period and Independence",
+      "question": "There were 13 original states. Name three.",
+      "acceptedAnswers": [
+        "New Hampshire",
+        "Massachusetts",
+        "Rhode Island",
+        "Connecticut",
+        "New York",
+        "New Jersey",
+        "Pennsylvania",
+        "Delaware",
+        "Maryland",
+        "Virginia",
+        "North Carolina",
+        "South Carolina",
+        "Georgia"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 65,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "A: Colonial Period and Independence",
+      "question": "What happened at the Constitutional Convention?",
+      "acceptedAnswers": [
+        "The Constitution was written.",
+        "The Founding Fathers wrote the Constitution."
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 66,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "A: Colonial Period and Independence",
+      "question": "When was the Constitution written?",
+      "acceptedAnswers": [
+        "1787"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 67,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "A: Colonial Period and Independence",
+      "question": "The Federalist Papers supported the passage of the U.S. Constitution. Name one of the writers.",
+      "acceptedAnswers": [
+        "(James) Madison",
+        "(Alexander) Hamilton",
+        "(John) Jay",
+        "Publius"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 68,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "A: Colonial Period and Independence",
+      "question": "What is one thing Benjamin Franklin is famous for?",
+      "acceptedAnswers": [
+        "U.S. diplomat",
+        "oldest member of the Constitutional Convention",
+        "first Postmaster General of the United States",
+        "writer of “Poor Richard’s Almanac”",
+        "started the first free libraries"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 69,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "A: Colonial Period and Independence",
+      "question": "Who is the “Father of Our Country”?",
+      "acceptedAnswers": [
+        "(George) Washington"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 70,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "A: Colonial Period and Independence",
+      "question": "Who was the first President?",
+      "acceptedAnswers": [
+        "(George) Washington"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": null
+    },
+    {
+      "number": 71,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "B: 1800s",
+      "question": "What territory did the United States buy from France in 1803?",
+      "acceptedAnswers": [
+        "the Louisiana Territory",
+        "Louisiana"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 72,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "B: 1800s",
+      "question": "Name one war fought by the United States in the 1800s.",
+      "acceptedAnswers": [
+        "War of 1812",
+        "Mexican-American War",
+        "Civil War",
+        "Spanish-American War"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 73,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "B: 1800s",
+      "question": "Name the U.S. war between the North and the South.",
+      "acceptedAnswers": [
+        "the Civil War",
+        "the War between the States"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 74,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "B: 1800s",
+      "question": "Name one problem that led to the Civil War.",
+      "acceptedAnswers": [
+        "slavery",
+        "economic reasons",
+        "states’ rights"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 75,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "B: 1800s",
+      "question": "What was one important thing that Abraham Lincoln did?",
+      "acceptedAnswers": [
+        "freed the slaves (Emancipation Proclamation)",
+        "saved (or preserved) the Union",
+        "led the United States during the Civil War"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": null
+    },
+    {
+      "number": 76,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "B: 1800s",
+      "question": "What did the Emancipation Proclamation do?",
+      "acceptedAnswers": [
+        "freed the slaves",
+        "freed slaves in the Confederacy",
+        "freed slaves in the Confederate states",
+        "freed slaves in most Southern states"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 77,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "B: 1800s",
+      "question": "What did Susan B. Anthony do?",
+      "acceptedAnswers": [
+        "fought for women’s rights",
+        "fought for civil rights"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 78,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "C: Recent American History and Other Important Historical Information",
+      "question": "Name one war fought by the United States in the 1900s.",
+      "acceptedAnswers": [
+        "World War I",
+        "World War II",
+        "Korean War",
+        "Vietnam War",
+        "(Persian) Gulf War"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": null
+    },
+    {
+      "number": 79,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "C: Recent American History and Other Important Historical Information",
+      "question": "Who was President during World War I?",
+      "acceptedAnswers": [
+        "(Woodrow) Wilson"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 80,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "C: Recent American History and Other Important Historical Information",
+      "question": "Who was President during the Great Depression and World War II?",
+      "acceptedAnswers": [
+        "(Franklin) Roosevelt"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 81,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "C: Recent American History and Other Important Historical Information",
+      "question": "Who did the United States fight in World War II?",
+      "acceptedAnswers": [
+        "Japan, Germany, and Italy"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 82,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "C: Recent American History and Other Important Historical Information",
+      "question": "Before he was President, Eisenhower was a general. What war was he in?",
+      "acceptedAnswers": [
+        "World War II"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 83,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "C: Recent American History and Other Important Historical Information",
+      "question": "During the Cold War, what was the main concern of the United States?",
+      "acceptedAnswers": [
+        "Communism"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 84,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "C: Recent American History and Other Important Historical Information",
+      "question": "What movement tried to end racial discrimination?",
+      "acceptedAnswers": [
+        "civil rights (movement)"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 85,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "C: Recent American History and Other Important Historical Information",
+      "question": "What did Martin Luther King, Jr. do?",
+      "acceptedAnswers": [
+        "fought for civil rights",
+        "worked for equality for all Americans"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": null
+    },
+    {
+      "number": 86,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "C: Recent American History and Other Important Historical Information",
+      "question": "What major event happened on September 11, 2001, in the United States?",
+      "acceptedAnswers": [
+        "Terrorists attacked the United States."
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 87,
+      "category": "AMERICAN HISTORY",
+      "subcategory": "C: Recent American History and Other Important Historical Information",
+      "question": "Name one American Indian tribe in the United States.",
+      "acceptedAnswers": [
+        "Cherokee",
+        "Navajo",
+        "Sioux",
+        "Chippewa",
+        "Choctaw",
+        "Pueblo",
+        "Apache",
+        "Iroquois",
+        "Creek",
+        "Blackfeet",
+        "Seminole",
+        "Cheyenne",
+        "Arawak",
+        "Shawnee",
+        "Mohegan",
+        "Huron",
+        "Oneida",
+        "Lakota",
+        "Crow",
+        "Teton",
+        "Hopi",
+        "Inuit"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null,
+      "officialNote": "[USCIS Officers will be supplied with a list of federally recognized American Indian tribes.]"
+    },
+    {
+      "number": 88,
+      "category": "INTEGRATED CIVICS",
+      "subcategory": "A: Geography",
+      "question": "Name one of the two longest rivers in the United States.",
+      "acceptedAnswers": [
+        "Missouri (River)",
+        "Mississippi (River)"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 89,
+      "category": "INTEGRATED CIVICS",
+      "subcategory": "A: Geography",
+      "question": "What ocean is on the West Coast of the United States?",
+      "acceptedAnswers": [
+        "Pacific (Ocean)"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 90,
+      "category": "INTEGRATED CIVICS",
+      "subcategory": "A: Geography",
+      "question": "What ocean is on the East Coast of the United States?",
+      "acceptedAnswers": [
+        "Atlantic (Ocean)"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 91,
+      "category": "INTEGRATED CIVICS",
+      "subcategory": "A: Geography",
+      "question": "Name one U.S. territory.",
+      "acceptedAnswers": [
+        "Puerto Rico",
+        "U.S. Virgin Islands",
+        "American Samoa",
+        "Northern Mariana Islands",
+        "Guam"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 92,
+      "category": "INTEGRATED CIVICS",
+      "subcategory": "A: Geography",
+      "question": "Name one state that borders Canada.",
+      "acceptedAnswers": [
+        "Maine",
+        "New Hampshire",
+        "Vermont",
+        "New York",
+        "Pennsylvania",
+        "Ohio",
+        "Michigan",
+        "Minnesota",
+        "North Dakota",
+        "Montana",
+        "Idaho",
+        "Washington",
+        "Alaska"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 93,
+      "category": "INTEGRATED CIVICS",
+      "subcategory": "A: Geography",
+      "question": "Name one state that borders Mexico.",
+      "acceptedAnswers": [
+        "California",
+        "Arizona",
+        "New Mexico",
+        "Texas"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 94,
+      "category": "INTEGRATED CIVICS",
+      "subcategory": "A: Geography",
+      "question": "What is the capital of the United States?",
+      "acceptedAnswers": [
+        "Washington, D.C."
+      ],
+      "is6520Exempt": true,
+      "dynamicField": null
+    },
+    {
+      "number": 95,
+      "category": "INTEGRATED CIVICS",
+      "subcategory": "A: Geography",
+      "question": "Where is the Statue of Liberty?",
+      "acceptedAnswers": [
+        "New York (Harbor)",
+        "Liberty Island"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": null,
+      "officialNote": "[Also acceptable are New Jersey, near New York City, and on the Hudson (River).]"
+    },
+    {
+      "number": 96,
+      "category": "INTEGRATED CIVICS",
+      "subcategory": "B: Symbols",
+      "question": "Why does the flag have 13 stripes?",
+      "acceptedAnswers": [
+        "because there were 13 original colonies",
+        "because the stripes represent the original colonies"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 97,
+      "category": "INTEGRATED CIVICS",
+      "subcategory": "B: Symbols",
+      "question": "Why does the flag have 50 stars?",
+      "acceptedAnswers": [
+        "because there is one star for each state",
+        "because each star represents a state",
+        "because there are 50 states"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": null
+    },
+    {
+      "number": 98,
+      "category": "INTEGRATED CIVICS",
+      "subcategory": "B: Symbols",
+      "question": "What is the name of the national anthem?",
+      "acceptedAnswers": [
+        "The Star-Spangled Banner"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    },
+    {
+      "number": 99,
+      "category": "INTEGRATED CIVICS",
+      "subcategory": "C: Holidays",
+      "question": "When do we celebrate Independence Day?",
+      "acceptedAnswers": [
+        "July 4"
+      ],
+      "is6520Exempt": true,
+      "dynamicField": null
+    },
+    {
+      "number": 100,
+      "category": "INTEGRATED CIVICS",
+      "subcategory": "C: Holidays",
+      "question": "Name two national U.S. holidays.",
+      "acceptedAnswers": [
+        "New Year’s Day",
+        "Martin Luther King, Jr. Day",
+        "Presidents’ Day",
+        "Memorial Day",
+        "Juneteenth",
+        "Independence Day",
+        "Labor Day",
+        "Columbus Day",
+        "Veterans Day",
+        "Thanksgiving",
+        "Christmas"
+      ],
+      "is6520Exempt": false,
+      "dynamicField": null
+    }
+  ]
+}

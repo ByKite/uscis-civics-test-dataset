@@ -1,0 +1,30 @@
+name: Validate dataset
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm test
+      - name: Check Python ZIP lookups
+        run: |
+          python3 examples/python_lookup.py 90012
+          python3 examples/python_lookup.py 20001
+          python3 examples/python_lookup.py 10003

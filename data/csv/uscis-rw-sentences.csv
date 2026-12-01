@@ -1,0 +1,51 @@
+id,topic,reading_sentence,writing_sentence,focus_words
+rw-01,Presidents & Leaders,Who was the first President?,Washington was the first President.,George Washington | Washington | first | President
+rw-02,Presidents & Leaders,Who was the second President?,Adams was the second President.,Adams | second | President
+rw-03,Presidents & Leaders,Who is the Father of Our Country?,Washington is the Father of Our Country.,Washington | Father of Our Country
+rw-04,Presidents & Leaders,Who was Abraham Lincoln?,Lincoln was President during the Civil War.,Abraham Lincoln | Lincoln | Civil War | during
+rw-05,Presidents & Leaders,Who is on the dollar bill?,Washington is on the dollar bill.,Washington | dollar bill
+rw-06,Government,Who lives in the White House?,The President lives in the White House.,President | lives | White House
+rw-07,Geography & Capitals,What is the capital of the United States?,"Washington, D.C. is the capital of the United States.","capital | Washington, D.C. | United States"
+rw-08,Government,Where is the White House?,"The White House is in Washington, D.C.","White House | Washington, D.C."
+rw-09,Government,Where does Congress meet?,"Congress meets in Washington, D.C.","Congress | meets | Washington, D.C."
+rw-10,Geography & Capitals,How many states are in the United States?,The United States has 50 states.,United States | fifty/50 | states
+rw-11,Government,How many Senators does Congress have?,Congress has 100 Senators.,Congress | one hundred/100 | Senators
+rw-12,Geography & Capitals,What is the largest state?,Alaska is the largest state.,Alaska | largest | state
+rw-13,Geography & Capitals,What state has the most people?,California has the most people.,California | most | people
+rw-14,Geography & Capitals,What was the first state?,Delaware was the first state.,Delaware | first | state
+rw-15,Geography & Capitals,What country is north of the United States?,Canada is north of the United States.,Canada | north | United States
+rw-16,Geography & Capitals,What country is south of the United States?,Mexico is south of the United States.,Mexico | south | United States
+rw-17,Geography & Capitals,What city was the first capital of the United States?,New York City was the first capital.,New York City | first | capital
+rw-18,Geography & Capitals,What city has the most people in America?,New York City has the most people.,New York City | most | people
+rw-19,History,Who lived in America first?,American Indians lived here first.,American Indians | lived | here | first
+rw-20,Symbols & Rights,What are the colors of the American flag?,"The flag is red, white, and blue.",flag | red | white | blue
+rw-21,Symbols & Rights,What is one right in the Bill of Rights?,Freedom of speech is one right.,Bill of Rights | freedom of speech | one | right
+rw-22,Citizenship & Voting,Who can vote in the United States?,Citizens can vote.,citizens | can | vote
+rw-23,Citizenship & Voting,Who elects Congress?,The people elect Congress.,people | elect | Congress
+rw-24,Citizenship & Voting,When do we vote for President?,We vote for President in November.,vote | President | November
+rw-25,Holidays,When is Presidents' Day?,Presidents' Day is in February.,Presidents' Day | February
+rw-26,Holidays,When is Memorial Day?,Memorial Day is in May.,Memorial Day | May
+rw-27,Holidays,When is Flag Day?,Flag Day is in June.,Flag Day | June
+rw-28,Holidays,When is Independence Day?,Independence Day is in July.,Independence Day | July
+rw-29,Holidays,When is Labor Day?,Labor Day is in September.,Labor Day | September
+rw-30,Holidays,When is Columbus Day?,Columbus Day is in October.,Columbus Day | October
+rw-31,Holidays,When is Thanksgiving?,Thanksgiving is in November.,Thanksgiving | November
+rw-32,Citizenship & Voting,Why do people come to America?,People come to the United States to be free.,people | come | United States | free
+rw-33,Citizenship & Voting,Why do people want to be a U.S. citizen?,People want to vote in the United States.,people | want | vote | U.S. | citizen
+rw-34,Citizenship & Voting,What do we pay to the government?,We pay taxes.,pay | taxes | government
+rw-35,Citizenship & Voting,Who has to pay in the United States?,Citizens pay taxes.,citizens | pay | taxes
+rw-36,Government,Who elects the President?,Citizens elect the President.,citizens | elect | President
+rw-37,Government,Where does the government meet?,Congress meets in the capital.,Congress | meets | capital
+rw-38,Presidents & Leaders,Who was George Washington?,Washington was the first President of the United States.,George Washington | Washington | first | President
+rw-39,Presidents & Leaders,Who lived in the White House?,Adams lived in the White House.,Adams | lived | White House
+rw-40,Presidents & Leaders,Name the first President of the United States.,Washington is the Father of Our Country.,name | Washington | Father of Our Country
+rw-41,Citizenship & Voting,What right do people have in America?,Citizens have freedom of speech.,citizens | have | freedom of speech
+rw-42,Citizenship & Voting,What is one right a citizen can have?,Citizens have the right to vote.,citizen | citizens | right | vote
+rw-43,Geography & Capitals,Where is the largest state in the U.S.?,Alaska is in the north.,Alaska | largest | north
+rw-44,Geography & Capitals,What state is in the United States?,Washington is one state.,Washington | one | state
+rw-45,History,Who lived here first?,American Indians lived in the United States.,American Indians | lived | United States
+rw-46,Citizenship & Voting,Why do people come here?,People come here to be free.,people | come | here | free
+rw-47,Citizenship & Voting,Who can we vote for in the U.S.?,We elect Senators and the President.,we | elect | Senators | President
+rw-48,Government,How many Senators are in Congress?,We have one hundred Senators in Congress.,one hundred/100 | Senators | Congress
+rw-49,Geography & Capitals,How many states are in America?,We have fifty states in the United States.,fifty/50 | states | United States
+rw-50,Symbols & Rights,What colors are on the American flag?,"The flag is red, white, and blue.",flag | red | white | blue

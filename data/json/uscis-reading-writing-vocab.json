@@ -1,0 +1,528 @@
+{
+  "retrievedAt": "2026-11-28T11:26:31Z",
+  "readingVocabulary": {
+    "title": "Reading Vocabulary for the Naturalization Test",
+    "revision": "rev. 07/14",
+    "totalEntries": 64,
+    "categories": [
+      {
+        "category": "PEOPLE",
+        "words": [
+          "Abraham Lincoln",
+          "George Washington"
+        ]
+      },
+      {
+        "category": "CIVICS",
+        "words": [
+          "American flag",
+          "Bill of Rights",
+          "capital",
+          "citizen",
+          "city",
+          "Congress",
+          "country",
+          "Father of Our Country",
+          "government",
+          "President",
+          "right",
+          "Senators",
+          "state/states",
+          "White House"
+        ]
+      },
+      {
+        "category": "PLACES",
+        "words": [
+          "America",
+          "United States",
+          "U.S."
+        ]
+      },
+      {
+        "category": "HOLIDAYS",
+        "words": [
+          "Presidents’ Day",
+          "Memorial Day",
+          "Flag Day",
+          "Independence Day",
+          "Labor Day",
+          "Columbus Day",
+          "Thanksgiving"
+        ]
+      },
+      {
+        "category": "QUESTION WORDS",
+        "words": [
+          "How",
+          "What",
+          "When",
+          "Where",
+          "Who",
+          "Why"
+        ]
+      },
+      {
+        "category": "VERBS",
+        "words": [
+          "can",
+          "come",
+          "do/does",
+          "elects",
+          "have/has",
+          "is/are/was/be",
+          "lives/lived",
+          "meet",
+          "name",
+          "pay",
+          "vote",
+          "want"
+        ]
+      },
+      {
+        "category": "OTHER (FUNCTION)",
+        "words": [
+          "a",
+          "for",
+          "here",
+          "in",
+          "of",
+          "on",
+          "the",
+          "to",
+          "we"
+        ]
+      },
+      {
+        "category": "OTHER (CONTENT)",
+        "words": [
+          "colors",
+          "dollar bill",
+          "first",
+          "largest",
+          "many",
+          "most",
+          "north",
+          "one",
+          "people",
+          "second",
+          "south"
+        ]
+      }
+    ],
+    "officialSourceUrl": "https://www.uscis.gov/sites/default/files/document/questions-and-answers/reading_vocab.txt",
+    "officialPdfUrl": "https://www.uscis.gov/sites/default/files/document/guides/reading_vocab.pdf"
+  },
+  "writingVocabulary": {
+    "title": "Writing Vocabulary for the Naturalization Test",
+    "revision": "rev. 07/14",
+    "totalEntries": 75,
+    "categories": [
+      {
+        "category": "PEOPLE",
+        "words": [
+          "Adams",
+          "Lincoln",
+          "Washington"
+        ]
+      },
+      {
+        "category": "CIVICS",
+        "words": [
+          "American Indians",
+          "capital",
+          "citizens",
+          "Civil War",
+          "Congress",
+          "Father of Our Country",
+          "flag",
+          "free",
+          "freedom of speech",
+          "President",
+          "right",
+          "Senators",
+          "state/states",
+          "White House"
+        ]
+      },
+      {
+        "category": "PLACES",
+        "words": [
+          "Alaska",
+          "California",
+          "Canada",
+          "Delaware",
+          "Mexico",
+          "New York City",
+          "United States",
+          "Washington",
+          "Washington, D.C."
+        ]
+      },
+      {
+        "category": "MONTHS",
+        "words": [
+          "February",
+          "May",
+          "June",
+          "July",
+          "September",
+          "October",
+          "November"
+        ]
+      },
+      {
+        "category": "HOLIDAYS",
+        "words": [
+          "Presidents’ Day",
+          "Memorial Day",
+          "Flag Day",
+          "Independence Day",
+          "Labor Day",
+          "Columbus Day",
+          "Thanksgiving"
+        ]
+      },
+      {
+        "category": "VERBS",
+        "words": [
+          "can",
+          "come",
+          "elect",
+          "have/has",
+          "is/was/be",
+          "lives/lived",
+          "meets",
+          "pay",
+          "vote",
+          "want"
+        ]
+      },
+      {
+        "category": "OTHER (FUNCTION)",
+        "words": [
+          "and",
+          "during",
+          "for",
+          "here",
+          "in",
+          "of",
+          "on",
+          "the",
+          "to",
+          "we"
+        ]
+      },
+      {
+        "category": "OTHER (CONTENT)",
+        "words": [
+          "blue",
+          "dollar bill",
+          "fifty/50",
+          "first",
+          "largest",
+          "most",
+          "north",
+          "one",
+          "one hundred/100",
+          "people",
+          "red",
+          "second",
+          "south",
+          "taxes",
+          "white"
+        ]
+      }
+    ],
+    "officialSourceUrl": "https://www.uscis.gov/sites/default/files/document/questions-and-answers/writing_vocab.txt",
+    "officialPdfUrl": "https://www.uscis.gov/sites/default/files/document/guides/writing_vocab.pdf"
+  },
+  "n400HaveYouEverVocabulary": {
+    "sourceType": "original_study_companion",
+    "officialFormReference": "https://www.uscis.gov/n-400",
+    "copyrightNote": "Terms reflect public-domain USCIS Form N-400 legal vocabulary; definitions and study context are 100% original to CivicsTutor.",
+    "totalTerms": 40,
+    "terms": [
+      {
+        "term": "claim",
+        "category": "Citizenship & Voting",
+        "partOfSpeech": "verb",
+        "plainEnglishDefinition": "To state or declare that something is true, such as falsely saying you are a U.S. citizen on a form or to an official.",
+        "interviewContext": "Have you ever claimed to be a U.S. citizen in writing or any other way?"
+      },
+      {
+        "term": "register to vote",
+        "category": "Citizenship & Voting",
+        "partOfSpeech": "verb phrase",
+        "plainEnglishDefinition": "To sign up officially on a government voter list so you can cast a ballot in an election.",
+        "interviewContext": "Have you ever registered to vote in any federal, state, or local election in the United States?"
+      },
+      {
+        "term": "hereditary title",
+        "category": "Titles & Status",
+        "partOfSpeech": "noun phrase",
+        "plainEnglishDefinition": "A royal or aristocratic rank, such as prince, duke, or baron, passed down through a family line.",
+        "interviewContext": "Do you now have, or did you ever have, a hereditary title or an order of nobility in any foreign country?"
+      },
+      {
+        "term": "order of nobility",
+        "category": "Titles & Status",
+        "partOfSpeech": "noun phrase",
+        "plainEnglishDefinition": "A formal social rank or aristocratic class granted by a monarch or foreign state.",
+        "interviewContext": "Are you willing to give up any inherited title or order of nobility when becoming a U.S. citizen?"
+      },
+      {
+        "term": "legally incompetent",
+        "category": "Legal Status",
+        "partOfSpeech": "adjective phrase",
+        "plainEnglishDefinition": "Officially determined by a court to be unable to make sound legal or personal decisions due to a mental condition.",
+        "interviewContext": "Have you ever been declared legally incompetent or been confined to a mental institution?"
+      },
+      {
+        "term": "owe overdue taxes",
+        "category": "Taxes & Finance",
+        "partOfSpeech": "verb phrase",
+        "plainEnglishDefinition": "To have unpaid federal, state, or local taxes that are past their legal payment deadline.",
+        "interviewContext": "Do you owe any overdue federal, state, or local taxes in the United States?"
+      },
+      {
+        "term": "nonresident",
+        "category": "Taxes & Finance",
+        "partOfSpeech": "noun",
+        "plainEnglishDefinition": "A person who claims not to live permanently in the United States for tax or legal purposes.",
+        "interviewContext": "Have you ever called yourself a nonresident on a federal, state, or local tax return since becoming a permanent resident?"
+      },
+      {
+        "term": "Communist Party",
+        "category": "Organizations & Ideology",
+        "partOfSpeech": "noun phrase",
+        "plainEnglishDefinition": "A political party that advocates state ownership of property and a single-party political system.",
+        "interviewContext": "Have you ever been a member of, or associated with, the Communist Party?"
+      },
+      {
+        "term": "totalitarian party",
+        "category": "Organizations & Ideology",
+        "partOfSpeech": "noun phrase",
+        "plainEnglishDefinition": "A political party seeking absolute government control over public and private life with no political opposition.",
+        "interviewContext": "Have you ever belonged to or supported any totalitarian party?"
+      },
+      {
+        "term": "terrorist organization",
+        "category": "Organizations & Ideology",
+        "partOfSpeech": "noun phrase",
+        "plainEnglishDefinition": "A group that uses violence, threats, or attacks against civilians or governments to pursue political or ideological goals.",
+        "interviewContext": "Have you ever been associated with or provided support to a terrorist organization?"
+      },
+      {
+        "term": "advocate",
+        "category": "Organizations & Ideology",
+        "partOfSpeech": "verb",
+        "plainEnglishDefinition": "To publicly recommend, promote, or argue in favor of an idea or action.",
+        "interviewContext": "Have you ever advocated the overthrow of any government by force or violence?"
+      },
+      {
+        "term": "overthrow",
+        "category": "Organizations & Ideology",
+        "partOfSpeech": "verb / noun",
+        "plainEnglishDefinition": "To remove a government or leader from power illegally or by force.",
+        "interviewContext": "Have you ever participated in or supported efforts to overthrow a government by force?"
+      },
+      {
+        "term": "persecution",
+        "category": "Human Rights",
+        "partOfSpeech": "noun",
+        "plainEnglishDefinition": "Severe, unfair harm, cruelty, or punishment directed at people because of their race, religion, nationality, political opinion, or social group.",
+        "interviewContext": "Have you ever persecuted any person because of race, religion, national origin, or political opinion?"
+      },
+      {
+        "term": "genocide",
+        "category": "Human Rights",
+        "partOfSpeech": "noun",
+        "plainEnglishDefinition": "The deliberate killing or destruction of an entire racial, ethnic, religious, or national group.",
+        "interviewContext": "Were you ever involved in any way with genocide?"
+      },
+      {
+        "term": "torture",
+        "category": "Human Rights",
+        "partOfSpeech": "noun / verb",
+        "plainEnglishDefinition": "Intentionally causing severe physical or mental pain to someone to punish, intimidate, or force information from them.",
+        "interviewContext": "Were you ever involved in any way with torture?"
+      },
+      {
+        "term": "paramilitary unit",
+        "category": "Armed Groups & Military",
+        "partOfSpeech": "noun phrase",
+        "plainEnglishDefinition": "An organized armed group structured like a military force that is not part of a country's official armed forces.",
+        "interviewContext": "Were you ever a member of, or did you help, a paramilitary unit?"
+      },
+      {
+        "term": "vigilante unit",
+        "category": "Armed Groups & Military",
+        "partOfSpeech": "noun phrase",
+        "plainEnglishDefinition": "An unofficial group of people who take law enforcement or punishment into their own hands without legal authority.",
+        "interviewContext": "Were you ever part of a self-defense or vigilante unit?"
+      },
+      {
+        "term": "rebel group",
+        "category": "Armed Groups & Military",
+        "partOfSpeech": "noun phrase",
+        "plainEnglishDefinition": "An armed organization that fights against an established government.",
+        "interviewContext": "Were you ever associated with a rebel group or guerrilla group?"
+      },
+      {
+        "term": "guerrilla group",
+        "category": "Armed Groups & Military",
+        "partOfSpeech": "noun phrase",
+        "plainEnglishDefinition": "A small, irregular armed force that uses surprise raids or ambushes against a larger military or government.",
+        "interviewContext": "Have you ever served in or assisted a guerrilla group?"
+      },
+      {
+        "term": "militia",
+        "category": "Armed Groups & Military",
+        "partOfSpeech": "noun",
+        "plainEnglishDefinition": "An armed force made up of ordinary citizens rather than full-time professional soldiers.",
+        "interviewContext": "Were you ever a member of a militia or insurgent organization?"
+      },
+      {
+        "term": "weapons training",
+        "category": "Armed Groups & Military",
+        "partOfSpeech": "noun phrase",
+        "plainEnglishDefinition": "Formal or informal instruction in how to use firearms, explosives, or combat equipment.",
+        "interviewContext": "Did you ever receive any type of military, paramilitary, or weapons training?"
+      },
+      {
+        "term": "recruit",
+        "category": "Armed Groups & Military",
+        "partOfSpeech": "verb",
+        "plainEnglishDefinition": "To actively persuade, enlist, or sign up someone to join an armed force or group.",
+        "interviewContext": "Did you ever recruit, enlist, or conscript any person under 15 years of age into an armed group?"
+      },
+      {
+        "term": "arrest",
+        "category": "Law Enforcement & Courts",
+        "partOfSpeech": "verb / noun",
+        "plainEnglishDefinition": "To be taken into legal custody by police or law enforcement officers because you are suspected of a crime.",
+        "interviewContext": "Have you ever been arrested by any law enforcement officer for any reason?"
+      },
+      {
+        "term": "cite",
+        "category": "Law Enforcement & Courts",
+        "partOfSpeech": "verb",
+        "plainEnglishDefinition": "To receive an official ticket or written notice from police or a court ordering you to pay a fine or appear in court.",
+        "interviewContext": "Have you ever been cited by any law enforcement officer, including for traffic or minor offenses?"
+      },
+      {
+        "term": "detain",
+        "category": "Law Enforcement & Courts",
+        "partOfSpeech": "verb",
+        "plainEnglishDefinition": "To be stopped and held by police, immigration officers, or other authorities so you are not free to leave.",
+        "interviewContext": "Have you ever been detained by any law enforcement or immigration officer?"
+      },
+      {
+        "term": "charge",
+        "category": "Law Enforcement & Courts",
+        "partOfSpeech": "verb / noun",
+        "plainEnglishDefinition": "A formal legal accusation by a prosecutor or police that a person committed a specific crime or offense.",
+        "interviewContext": "Have you ever been charged with committing, attempting to commit, or assisting in committing a crime?"
+      },
+      {
+        "term": "convict",
+        "category": "Law Enforcement & Courts",
+        "partOfSpeech": "verb",
+        "plainEnglishDefinition": "To be officially found guilty of a crime by a judge or jury, or by entering a guilty plea in court.",
+        "interviewContext": "Have you ever been convicted of a crime or offense in any country?"
+      },
+      {
+        "term": "probation",
+        "category": "Law Enforcement & Courts",
+        "partOfSpeech": "noun",
+        "plainEnglishDefinition": "A court-ordered period of supervision in the community instead of serving time in jail, with strict rules to follow.",
+        "interviewContext": "Have you ever been placed on probation, parole, or in an alternative sentencing program?"
+      },
+      {
+        "term": "parole",
+        "category": "Law Enforcement & Courts",
+        "partOfSpeech": "noun",
+        "plainEnglishDefinition": "Conditional early release from prison before a full sentence ends, subject to ongoing supervision.",
+        "interviewContext": "Have you ever been released on parole or given a suspended sentence?"
+      },
+      {
+        "term": "habitual drunkard",
+        "category": "Good Moral Character",
+        "partOfSpeech": "noun phrase",
+        "plainEnglishDefinition": "A person who regularly drinks alcohol to the point of losing self-control or harming daily responsibilities.",
+        "interviewContext": "Have you ever been a habitual drunkard?"
+      },
+      {
+        "term": "prostitution",
+        "category": "Good Moral Character",
+        "partOfSpeech": "noun",
+        "plainEnglishDefinition": "Engaging in sexual activity in exchange for money or something of value.",
+        "interviewContext": "Have you ever been a prostitute or procured anyone for prostitution?"
+      },
+      {
+        "term": "smuggle",
+        "category": "Good Moral Character",
+        "partOfSpeech": "verb",
+        "plainEnglishDefinition": "To secretly and illegally transport people, drugs, or restricted goods across a border.",
+        "interviewContext": "Have you ever sold or smuggled controlled substances, illegal drugs, or narcotics?"
+      },
+      {
+        "term": "polygamy",
+        "category": "Good Moral Character",
+        "partOfSpeech": "noun",
+        "plainEnglishDefinition": "The practice of being legally married to more than one spouse at the same time.",
+        "interviewContext": "Have you ever been married to more than one person at the same time?"
+      },
+      {
+        "term": "alimony",
+        "category": "Good Moral Character",
+        "partOfSpeech": "noun",
+        "plainEnglishDefinition": "Court-ordered financial support paid to a former spouse after a divorce or legal separation.",
+        "interviewContext": "Have you ever failed to support your dependents or to pay court-ordered alimony?"
+      },
+      {
+        "term": "misrepresentation",
+        "category": "Immigration Integrity",
+        "partOfSpeech": "noun",
+        "plainEnglishDefinition": "Deliberately giving false, misleading, or untrue information to gain an immigration or legal benefit.",
+        "interviewContext": "Have you ever given any U.S. government official information or documentation that was false, fraudulent, or misleading?"
+      },
+      {
+        "term": "removal",
+        "category": "Immigration Integrity",
+        "partOfSpeech": "noun",
+        "plainEnglishDefinition": "The formal legal process (also called deportation) by which the U.S. government orders a noncitizen to leave the country.",
+        "interviewContext": "Have you ever been ordered removed, excluded, or deported from the United States?"
+      },
+      {
+        "term": "Selective Service",
+        "category": "Civic Duties & Oath",
+        "partOfSpeech": "noun phrase",
+        "plainEnglishDefinition": "The U.S. federal registration system that maintains a list of male residents aged 18 to 25 in case a military draft is ever needed.",
+        "interviewContext": "If you lived in the United States between ages 18 and 26, did you register for the Selective Service?"
+      },
+      {
+        "term": "bear arms",
+        "category": "Civic Duties & Oath",
+        "partOfSpeech": "verb phrase",
+        "plainEnglishDefinition": "To carry weapons and serve in armed military defense of the United States if required by law.",
+        "interviewContext": "If the law requires it, are you willing to bear arms on behalf of the United States?"
+      },
+      {
+        "term": "noncombatant service",
+        "category": "Civic Duties & Oath",
+        "partOfSpeech": "noun phrase",
+        "plainEnglishDefinition": "Military service that supports the armed forces without carrying weapons or fighting in combat, such as medical or clerical duties.",
+        "interviewContext": "If the law requires it, are you willing to perform noncombatant services in the U.S. Armed Forces?"
+      },
+      {
+        "term": "allegiance",
+        "category": "Civic Duties & Oath",
+        "partOfSpeech": "noun",
+        "plainEnglishDefinition": "Loyalty, faithfulness, and commitment to a country and its Constitution.",
+        "interviewContext": "Are you willing to take the full Oath of Allegiance to the United States?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "USCIS Naturalization Civics Test (2025 & 2008), Live U.S. Officials & ZIP-to-District Open Dataset"
+message: "If you use this dataset in research, civic applications, benchmarks, or educational tools, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "CivicsTutor Open Data Maintainers"
+    website: "https://civicstutor.com"
+repository-code: "https://github.com/ByKite/uscis-civics-test-dataset"
+url: "https://github.com/ByKite/uscis-civics-test-dataset"
+version: "2026.12.1"
+date-released: "2026-12-01"
+license: CC0-1.0
+keywords:
+  - uscis
+  - us-citizenship-test
+  - civics-test
+  - naturalization
+  - n-400
+  - m-1778
+  - us-officials
+  - us-congress
+  - zcta5
+  - congressional-districts
+  - open-data
+  - public-domain
+abstract: >-
+  Machine-readable, schema-validated open dataset combining the 2025 (128-question, Form M-1778)
+  and 2008 (100-question) USCIS naturalization civics question banks, official Reading and Writing
+  vocabulary lists, 50 vocabulary-verified practice sentences, 40 plain-English N-400 interview
+  legal terms, live incumbent federal/state/territorial/congressional officials, and a complete
+  33,791-ZIP Census ZCTA5 to 119th Congressional District mapping in JSON, CSV, and JSONL formats.

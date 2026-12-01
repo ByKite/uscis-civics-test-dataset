@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Canonical snapshots are checksummed as received, including their line endings.
+data/json/*.json -text

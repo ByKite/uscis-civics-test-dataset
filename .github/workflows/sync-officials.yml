@@ -1,0 +1,72 @@
+name: Sync U.S. officials
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: sync-officials
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Sync officials, rebuild exports, and validate
+        run: npm run sync:officials && npm run build && npm run validate
+      - name: Compare official records and source revisions
+        id: compare
+        run: |
+          node --input-type=module >> "$GITHUB_OUTPUT" <<'NODE'
+          import { execFileSync } from 'node:child_process';
+          import { readFileSync } from 'node:fs';
+          import { isDeepStrictEqual } from 'node:util';
+
+          function comparable(json) {
+            const { asOfDate, retrievedAt, ...snapshot } = JSON.parse(json);
+            // Only the generated "as of" date moves with the poll; dates elsewhere are evidence.
+            function normalizeNote(note) {
+              return note.replace(/(\bas of )(\d{4}-\d{2}-\d{2})\b/i, (match, prefix, date) =>
+                date === asOfDate ? `${prefix}<asOfDate>` : match);
+            }
+            snapshot.congressSessionNote = normalizeNote(snapshot.congressSessionNote);
+            for (const seat of Object.values(snapshot.houseRepresentatives)) {
+              if (typeof seat.vacancyNote === 'string') seat.vacancyNote = normalizeNote(seat.vacancyNote);
+            }
+            return snapshot;
+          }
+
+          const path = 'data/json/us-officials.json';
+          const previous = comparable(execFileSync('git', ['show', `HEAD:${path}`], { encoding: 'utf8' }));
+          const current = comparable(readFileSync(path, 'utf8'));
+          console.log(`changed=${!isDeepStrictEqual(previous, current)}`);
+          NODE
+      - name: Open or update officials pull request
+        if: steps.compare.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          base: main
+          branch: automation/sync-officials
+          title: Update U.S. officials dataset
+          commit-message: Update U.S. officials dataset and exports
+          body: Updated official records or source revisions and regenerated the associated exports and checksums.
+          delete-branch: true
+          add-paths: |
+            data/json/us-officials.json
+            data/csv/us-officials-federal.csv
+            data/csv/us-officials-states.csv
+            data/csv/us-officials-house.csv
+            datapackage.json
+            datapackage-tabular.json
+            SHA256SUMS.txt

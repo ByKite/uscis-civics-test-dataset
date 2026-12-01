@@ -1,0 +1,16 @@
+{
+  "name": "uscis-civics-test-dataset",
+  "version": "2026.12.1",
+  "private": true,
+  "type": "module",
+  "license": "CC0-1.0",
+  "engines": { "node": ">=20.0.0" },
+  "scripts": {
+    "build": "node scripts/build-exports.mjs",
+    "build:check": "node scripts/build-exports.mjs --check",
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/build-exports.mjs --check && node scripts/validate.mjs && node examples/node-lookup.mjs 90012 && node examples/node-lookup.mjs 20001",
+    "sync:officials": "node scripts/sync-officials.mjs",
+    "sync:zips": "node scripts/sync-zip-districts.mjs"
+  }
+}

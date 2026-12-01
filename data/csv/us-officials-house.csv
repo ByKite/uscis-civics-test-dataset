@@ -1,0 +1,442 @@
+district,state,seat_type,status,name,party,bioguide_id,vacancy_note,as_of_date
+AK-00,AK,voting,incumbent,Nicholas J. Begich III,Republican,B001323,,2026-11-28
+AL-01,AL,voting,incumbent,Barry Moore,Republican,M001212,,2026-11-28
+AL-02,AL,voting,incumbent,Shomari Figures,Democratic,F000481,,2026-11-28
+AL-03,AL,voting,incumbent,Mike Rogers,Republican,R000575,,2026-11-28
+AL-04,AL,voting,incumbent,Robert B. Aderholt,Republican,A000055,,2026-11-28
+AL-05,AL,voting,incumbent,Dale W. Strong,Republican,S001220,,2026-11-28
+AL-06,AL,voting,incumbent,Gary J. Palmer,Republican,P000609,,2026-11-28
+AL-07,AL,voting,incumbent,Terri A. Sewell,Democratic,S001185,,2026-11-28
+AR-01,AR,voting,incumbent,"Eric A. ""Rick"" Crawford",Republican,C001087,,2026-11-28
+AR-02,AR,voting,incumbent,J. French Hill,Republican,H001072,,2026-11-28
+AR-03,AR,voting,incumbent,Steve Womack,Republican,W000809,,2026-11-28
+AR-04,AR,voting,incumbent,Bruce Westerman,Republican,W000821,,2026-11-28
+AS-00,AS,nonvoting,incumbent,Aumua Amata Coleman Radewagen,Republican,R000600,,2026-11-28
+AZ-01,AZ,voting,incumbent,David Schweikert,Republican,S001183,,2026-11-28
+AZ-02,AZ,voting,incumbent,Elijah Crane,Republican,C001132,,2026-11-28
+AZ-03,AZ,voting,incumbent,Yassamin Ansari,Democratic,A000381,,2026-11-28
+AZ-04,AZ,voting,incumbent,Greg Stanton,Democratic,S001211,,2026-11-28
+AZ-05,AZ,voting,incumbent,Andy Biggs,Republican,B001302,,2026-11-28
+AZ-06,AZ,voting,incumbent,Juan Ciscomani,Republican,C001133,,2026-11-28
+AZ-07,AZ,voting,incumbent,Adelita S. Grijalva,Democratic,G000606,,2026-11-28
+AZ-08,AZ,voting,incumbent,Abraham J. Hamadeh,Republican,H001098,,2026-11-28
+AZ-09,AZ,voting,incumbent,Paul A. Gosar,Republican,G000565,,2026-11-28
+CA-01,CA,voting,incumbent,James Gallagher,Republican,G000607,,2026-11-28
+CA-02,CA,voting,incumbent,Jared Huffman,Democratic,H001068,,2026-11-28
+CA-03,CA,voting,incumbent,Kevin Kiley,Independent,K000401,,2026-11-28
+CA-04,CA,voting,incumbent,Mike Thompson,Democratic,T000460,,2026-11-28
+CA-05,CA,voting,incumbent,Tom McClintock,Republican,M001177,,2026-11-28
+CA-06,CA,voting,incumbent,Ami Bera,Democratic,B001287,,2026-11-28
+CA-07,CA,voting,incumbent,Doris O. Matsui,Democratic,M001163,,2026-11-28
+CA-08,CA,voting,incumbent,John Garamendi,Democratic,G000559,,2026-11-28
+CA-09,CA,voting,incumbent,Josh Harder,Democratic,H001090,,2026-11-28
+CA-10,CA,voting,incumbent,Mark DeSaulnier,Democratic,D000623,,2026-11-28
+CA-11,CA,voting,incumbent,Nancy Pelosi,Democratic,P000197,,2026-11-28
+CA-12,CA,voting,incumbent,Lateefah Simon,Democratic,S001231,,2026-11-28
+CA-13,CA,voting,incumbent,Adam Gray,Democratic,G000605,,2026-11-28
+CA-14,CA,voting,incumbent,Aisha Wahab,Democratic,W000832,,2026-11-28
+CA-15,CA,voting,incumbent,Kevin Mullin,Democratic,M001225,,2026-11-28
+CA-16,CA,voting,incumbent,Sam T. Liccardo,Democratic,L000607,,2026-11-28
+CA-17,CA,voting,incumbent,Ro Khanna,Democratic,K000389,,2026-11-28
+CA-18,CA,voting,incumbent,Zoe Lofgren,Democratic,L000397,,2026-11-28
+CA-19,CA,voting,incumbent,Jimmy Panetta,Democratic,P000613,,2026-11-28
+CA-20,CA,voting,incumbent,Vince Fong,Republican,F000480,,2026-11-28
+CA-21,CA,voting,incumbent,Jim Costa,Democratic,C001059,,2026-11-28
+CA-22,CA,voting,incumbent,David G. Valadao,Republican,V000129,,2026-11-28
+CA-23,CA,voting,incumbent,Jay Obernolte,Republican,O000019,,2026-11-28
+CA-24,CA,voting,incumbent,Salud O. Carbajal,Democratic,C001112,,2026-11-28
+CA-25,CA,voting,incumbent,Raul Ruiz,Democratic,R000599,,2026-11-28
+CA-26,CA,voting,incumbent,Julia Brownley,Democratic,B001285,,2026-11-28
+CA-27,CA,voting,incumbent,George Whitesides,Democratic,W000830,,2026-11-28
+CA-28,CA,voting,incumbent,Judy Chu,Democratic,C001080,,2026-11-28
+CA-29,CA,voting,incumbent,Luz M. Rivas,Democratic,R000620,,2026-11-28
+CA-30,CA,voting,incumbent,Laura Friedman,Democratic,F000483,,2026-11-28
+CA-31,CA,voting,incumbent,"Gilbert Ray Cisneros, Jr.",Democratic,C001123,,2026-11-28
+CA-32,CA,voting,incumbent,Brad Sherman,Democratic,S000344,,2026-11-28
+CA-33,CA,voting,incumbent,Pete Aguilar,Democratic,A000371,,2026-11-28
+CA-34,CA,voting,incumbent,Jimmy Gomez,Democratic,G000585,,2026-11-28
+CA-35,CA,voting,incumbent,Norma J. Torres,Democratic,T000474,,2026-11-28
+CA-36,CA,voting,incumbent,Ted Lieu,Democratic,L000582,,2026-11-28
+CA-37,CA,voting,incumbent,Sydney Kamlager-Dove,Democratic,K000400,,2026-11-28
+CA-38,CA,voting,incumbent,Linda T. Sánchez,Democratic,S001156,,2026-11-28
+CA-39,CA,voting,incumbent,Mark Takano,Democratic,T000472,,2026-11-28
+CA-40,CA,voting,incumbent,Young Kim,Republican,K000397,,2026-11-28
+CA-41,CA,voting,incumbent,Ken Calvert,Republican,C000059,,2026-11-28
+CA-42,CA,voting,incumbent,Robert Garcia,Democratic,G000598,,2026-11-28
+CA-43,CA,voting,incumbent,Maxine Waters,Democratic,W000187,,2026-11-28
+CA-44,CA,voting,incumbent,Nanette Diaz Barragán,Democratic,B001300,,2026-11-28
+CA-45,CA,voting,incumbent,Derek Tran,Democratic,T000491,,2026-11-28
+CA-46,CA,voting,incumbent,J. Luis Correa,Democratic,C001110,,2026-11-28
+CA-47,CA,voting,incumbent,Dave Min,Democratic,M001241,,2026-11-28
+CA-48,CA,voting,incumbent,Darrell Issa,Republican,I000056,,2026-11-28
+CA-49,CA,voting,incumbent,Mike Levin,Democratic,L000593,,2026-11-28
+CA-50,CA,voting,incumbent,Scott H. Peters,Democratic,P000608,,2026-11-28
+CA-51,CA,voting,incumbent,Sara Jacobs,Democratic,J000305,,2026-11-28
+CA-52,CA,voting,incumbent,Juan Vargas,Democratic,V000130,,2026-11-28
+CO-01,CO,voting,incumbent,Diana DeGette,Democratic,D000197,,2026-11-28
+CO-02,CO,voting,incumbent,Joe Neguse,Democratic,N000191,,2026-11-28
+CO-03,CO,voting,incumbent,Jeff Hurd,Republican,H001100,,2026-11-28
+CO-04,CO,voting,incumbent,Lauren Boebert,Republican,B000825,,2026-11-28
+CO-05,CO,voting,incumbent,Jeff Crank,Republican,C001137,,2026-11-28
+CO-06,CO,voting,incumbent,Jason Crow,Democratic,C001121,,2026-11-28
+CO-07,CO,voting,incumbent,Brittany Pettersen,Democratic,P000620,,2026-11-28
+CO-08,CO,voting,incumbent,Gabe Evans,Republican,E000300,,2026-11-28
+CT-01,CT,voting,incumbent,John B. Larson,Democratic,L000557,,2026-11-28
+CT-02,CT,voting,incumbent,Joe Courtney,Democratic,C001069,,2026-11-28
+CT-03,CT,voting,incumbent,Rosa L. DeLauro,Democratic,D000216,,2026-11-28
+CT-04,CT,voting,incumbent,James A. Himes,Democratic,H001047,,2026-11-28
+CT-05,CT,voting,incumbent,Jahana Hayes,Democratic,H001081,,2026-11-28
+DC-00,DC,nonvoting,incumbent,Eleanor Holmes Norton,Democratic,N000147,,2026-11-28
+DE-00,DE,voting,incumbent,Sarah McBride,Democratic,M001238,,2026-11-28
+FL-01,FL,voting,incumbent,Jimmy Patronis,Republican,P000622,,2026-11-28
+FL-02,FL,voting,incumbent,Neal P. Dunn,Republican,D000628,,2026-11-28
+FL-03,FL,voting,incumbent,Kat Cammack,Republican,C001039,,2026-11-28
+FL-04,FL,voting,incumbent,Aaron Bean,Republican,B001314,,2026-11-28
+FL-05,FL,voting,incumbent,John H. Rutherford,Republican,R000609,,2026-11-28
+FL-06,FL,voting,incumbent,Randy Fine,Republican,F000484,,2026-11-28
+FL-07,FL,voting,incumbent,Cory Mills,Republican,M001216,,2026-11-28
+FL-08,FL,voting,incumbent,Mike Haridopolos,Republican,H001099,,2026-11-28
+FL-09,FL,voting,incumbent,Darren Soto,Democratic,S001200,,2026-11-28
+FL-10,FL,voting,incumbent,Maxwell Frost,Democratic,F000476,,2026-11-28
+FL-11,FL,voting,incumbent,Daniel Webster,Republican,W000806,,2026-11-28
+FL-12,FL,voting,incumbent,Gus M. Bilirakis,Republican,B001257,,2026-11-28
+FL-13,FL,voting,incumbent,Anna Paulina Luna,Republican,L000596,,2026-11-28
+FL-14,FL,voting,incumbent,Kathy Castor,Democratic,C001066,,2026-11-28
+FL-15,FL,voting,incumbent,Laurel M. Lee,Republican,L000597,,2026-11-28
+FL-16,FL,voting,incumbent,Vern Buchanan,Republican,B001260,,2026-11-28
+FL-17,FL,voting,incumbent,W. Gregory Steube,Republican,S001214,,2026-11-28
+FL-18,FL,voting,incumbent,Scott Franklin,Republican,F000472,,2026-11-28
+FL-19,FL,voting,incumbent,Byron Donalds,Republican,D000032,,2026-11-28
+FL-20,FL,voting,vacant,,,,Seat vacant as of 2026-11-28 (119th Congress). Re-run scripts/sync-officials.mjs after the seat is filled or the next Congress convenes.,2026-11-28
+FL-21,FL,voting,incumbent,Brian J. Mast,Republican,M001199,,2026-11-28
+FL-22,FL,voting,incumbent,Lois Frankel,Democratic,F000462,,2026-11-28
+FL-23,FL,voting,incumbent,Jared Moskowitz,Democratic,M001217,,2026-11-28
+FL-24,FL,voting,incumbent,Frederica S. Wilson,Democratic,W000808,,2026-11-28
+FL-25,FL,voting,incumbent,Debbie Wasserman Schultz,Democratic,W000797,,2026-11-28
+FL-26,FL,voting,incumbent,Mario Diaz-Balart,Republican,D000600,,2026-11-28
+FL-27,FL,voting,incumbent,Maria Elvira Salazar,Republican,S000168,,2026-11-28
+FL-28,FL,voting,incumbent,Carlos A. Gimenez,Republican,G000593,,2026-11-28
+GA-01,GA,voting,incumbent,"Earl L. ""Buddy"" Carter",Republican,C001103,,2026-11-28
+GA-02,GA,voting,incumbent,"Sanford D. Bishop, Jr.",Democratic,B000490,,2026-11-28
+GA-03,GA,voting,incumbent,Brian Jack,Republican,J000311,,2026-11-28
+GA-04,GA,voting,incumbent,"Henry C. ""Hank"" Johnson, Jr.",Democratic,J000288,,2026-11-28
+GA-05,GA,voting,incumbent,Nikema Williams,Democratic,W000788,,2026-11-28
+GA-06,GA,voting,incumbent,Lucy McBath,Democratic,M001208,,2026-11-28
+GA-07,GA,voting,incumbent,Richard McCormick,Republican,M001218,,2026-11-28
+GA-08,GA,voting,incumbent,Austin Scott,Republican,S001189,,2026-11-28
+GA-09,GA,voting,incumbent,Andrew S. Clyde,Republican,C001116,,2026-11-28
+GA-10,GA,voting,incumbent,Mike Collins,Republican,C001129,,2026-11-28
+GA-11,GA,voting,incumbent,Barry Loudermilk,Republican,L000583,,2026-11-28
+GA-12,GA,voting,incumbent,Rick W. Allen,Republican,A000372,,2026-11-28
+GA-13,GA,voting,incumbent,Everton Blair Jr.,Democratic,B001328,,2026-11-28
+GA-14,GA,voting,incumbent,Clay Fuller,Republican,F000485,,2026-11-28
+GU-00,GU,nonvoting,incumbent,James C. Moylan,Republican,M001219,,2026-11-28
+HI-01,HI,voting,incumbent,Ed Case,Democratic,C001055,,2026-11-28
+HI-02,HI,voting,incumbent,Jill N. Tokuda,Democratic,T000487,,2026-11-28
+IA-01,IA,voting,incumbent,Mariannette Miller-Meeks,Republican,M001215,,2026-11-28
+IA-02,IA,voting,incumbent,Ashley Hinson,Republican,H001091,,2026-11-28
+IA-03,IA,voting,incumbent,Zachary Nunn,Republican,N000193,,2026-11-28
+IA-04,IA,voting,incumbent,Randy Feenstra,Republican,F000446,,2026-11-28
+ID-01,ID,voting,incumbent,Russ Fulcher,Republican,F000469,,2026-11-28
+ID-02,ID,voting,incumbent,Michael K. Simpson,Republican,S001148,,2026-11-28
+IL-01,IL,voting,incumbent,Jonathan L. Jackson,Democratic,J000309,,2026-11-28
+IL-02,IL,voting,incumbent,Robin L. Kelly,Democratic,K000385,,2026-11-28
+IL-03,IL,voting,incumbent,Delia C. Ramirez,Democratic,R000617,,2026-11-28
+IL-04,IL,voting,incumbent,"Jesús G. ""Chuy"" García",Democratic,G000586,,2026-11-28
+IL-05,IL,voting,incumbent,Mike Quigley,Democratic,Q000023,,2026-11-28
+IL-06,IL,voting,incumbent,Sean Casten,Democratic,C001117,,2026-11-28
+IL-07,IL,voting,incumbent,Danny K. Davis,Democratic,D000096,,2026-11-28
+IL-08,IL,voting,incumbent,Raja Krishnamoorthi,Democratic,K000391,,2026-11-28
+IL-09,IL,voting,incumbent,Janice D. Schakowsky,Democratic,S001145,,2026-11-28
+IL-10,IL,voting,incumbent,Bradley Scott Schneider,Democratic,S001190,,2026-11-28
+IL-11,IL,voting,incumbent,Bill Foster,Democratic,F000454,,2026-11-28
+IL-12,IL,voting,incumbent,Mike Bost,Republican,B001295,,2026-11-28
+IL-13,IL,voting,incumbent,Nikki Budzinski,Democratic,B001315,,2026-11-28
+IL-14,IL,voting,incumbent,Lauren Underwood,Democratic,U000040,,2026-11-28
+IL-15,IL,voting,incumbent,Mary E. Miller,Republican,M001211,,2026-11-28
+IL-16,IL,voting,incumbent,Darin LaHood,Republican,L000585,,2026-11-28
+IL-17,IL,voting,incumbent,Eric Sorensen,Democratic,S001225,,2026-11-28
+IN-01,IN,voting,incumbent,Frank J. Mrvan,Democratic,M001214,,2026-11-28
+IN-02,IN,voting,incumbent,Rudy Yakym III,Republican,Y000067,,2026-11-28
+IN-03,IN,voting,incumbent,Marlin A. Stutzman,Republican,S001188,,2026-11-28
+IN-04,IN,voting,incumbent,James R. Baird,Republican,B001307,,2026-11-28
+IN-05,IN,voting,incumbent,Victoria Spartz,Republican,S000929,,2026-11-28
+IN-06,IN,voting,incumbent,Jefferson Shreve,Republican,S001229,,2026-11-28
+IN-07,IN,voting,incumbent,André Carson,Democratic,C001072,,2026-11-28
+IN-08,IN,voting,incumbent,Mark B. Messmer,Republican,M001233,,2026-11-28
+IN-09,IN,voting,incumbent,Erin Houchin,Republican,H001093,,2026-11-28
+KS-01,KS,voting,incumbent,Tracey Mann,Republican,M000871,,2026-11-28
+KS-02,KS,voting,incumbent,Derek Schmidt,Republican,S001228,,2026-11-28
+KS-03,KS,voting,incumbent,Sharice Davids,Democratic,D000629,,2026-11-28
+KS-04,KS,voting,incumbent,Ron Estes,Republican,E000298,,2026-11-28
+KY-01,KY,voting,incumbent,James Comer,Republican,C001108,,2026-11-28
+KY-02,KY,voting,incumbent,Brett Guthrie,Republican,G000558,,2026-11-28
+KY-03,KY,voting,incumbent,Morgan McGarvey,Democratic,M001220,,2026-11-28
+KY-04,KY,voting,incumbent,Thomas Massie,Republican,M001184,,2026-11-28
+KY-05,KY,voting,incumbent,Harold Rogers,Republican,R000395,,2026-11-28
+KY-06,KY,voting,incumbent,Andy Barr,Republican,B001282,,2026-11-28
+LA-01,LA,voting,incumbent,Steve Scalise,Republican,S001176,,2026-11-28
+LA-02,LA,voting,incumbent,Troy A. Carter,Democratic,C001125,,2026-11-28
+LA-03,LA,voting,incumbent,Clay Higgins,Republican,H001077,,2026-11-28
+LA-04,LA,voting,incumbent,Mike Johnson,Republican,J000299,,2026-11-28
+LA-05,LA,voting,incumbent,Julia Letlow,Republican,L000595,,2026-11-28
+LA-06,LA,voting,incumbent,Cleo Fields,Democratic,F000110,,2026-11-28
+MA-01,MA,voting,incumbent,Richard E. Neal,Democratic,N000015,,2026-11-28
+MA-02,MA,voting,incumbent,James P. McGovern,Democratic,M000312,,2026-11-28
+MA-03,MA,voting,incumbent,Lori Trahan,Democratic,T000482,,2026-11-28
+MA-04,MA,voting,incumbent,Jake Auchincloss,Democratic,A000148,,2026-11-28
+MA-05,MA,voting,incumbent,Katherine M. Clark,Democratic,C001101,,2026-11-28
+MA-06,MA,voting,incumbent,Seth Moulton,Democratic,M001196,,2026-11-28
+MA-07,MA,voting,incumbent,Ayanna Pressley,Democratic,P000617,,2026-11-28
+MA-08,MA,voting,incumbent,Stephen F. Lynch,Democratic,L000562,,2026-11-28
+MA-09,MA,voting,incumbent,William R. Keating,Democratic,K000375,,2026-11-28
+MD-01,MD,voting,incumbent,Andy Harris,Republican,H001052,,2026-11-28
+MD-02,MD,voting,incumbent,"Johnny Olszewski, Jr.",Democratic,O000176,,2026-11-28
+MD-03,MD,voting,incumbent,Sarah Elfreth,Democratic,E000301,,2026-11-28
+MD-04,MD,voting,incumbent,Glenn Ivey,Democratic,I000058,,2026-11-28
+MD-05,MD,voting,incumbent,Steny H. Hoyer,Democratic,H000874,,2026-11-28
+MD-06,MD,voting,incumbent,April McClain Delaney,Democratic,M001232,,2026-11-28
+MD-07,MD,voting,incumbent,Kweisi Mfume,Democratic,M000687,,2026-11-28
+MD-08,MD,voting,incumbent,Jamie Raskin,Democratic,R000606,,2026-11-28
+ME-01,ME,voting,incumbent,Chellie Pingree,Democratic,P000597,,2026-11-28
+ME-02,ME,voting,incumbent,Jared F. Golden,Democratic,G000592,,2026-11-28
+MI-01,MI,voting,incumbent,Jack Bergman,Republican,B001301,,2026-11-28
+MI-02,MI,voting,incumbent,John R. Moolenaar,Republican,M001194,,2026-11-28
+MI-03,MI,voting,incumbent,Hillary J. Scholten,Democratic,S001221,,2026-11-28
+MI-04,MI,voting,incumbent,Bill Huizenga,Republican,H001058,,2026-11-28
+MI-05,MI,voting,incumbent,Tim Walberg,Republican,W000798,,2026-11-28
+MI-06,MI,voting,incumbent,Debbie Dingell,Democratic,D000624,,2026-11-28
+MI-07,MI,voting,incumbent,Tom Barrett,Republican,B001321,,2026-11-28
+MI-08,MI,voting,incumbent,Kristen McDonald Rivet,Democratic,M001237,,2026-11-28
+MI-09,MI,voting,incumbent,Lisa C. McClain,Republican,M001136,,2026-11-28
+MI-10,MI,voting,incumbent,John James,Republican,J000307,,2026-11-28
+MI-11,MI,voting,incumbent,Haley M. Stevens,Democratic,S001215,,2026-11-28
+MI-12,MI,voting,incumbent,Rashida Tlaib,Democratic,T000481,,2026-11-28
+MI-13,MI,voting,incumbent,Shri Thanedar,Democratic,T000488,,2026-11-28
+MN-01,MN,voting,incumbent,Brad Finstad,Republican,F000475,,2026-11-28
+MN-02,MN,voting,incumbent,Angie Craig,Democratic,C001119,,2026-11-28
+MN-03,MN,voting,incumbent,Kelly Morrison,Democratic,M001234,,2026-11-28
+MN-04,MN,voting,incumbent,Betty McCollum,Democratic,M001143,,2026-11-28
+MN-05,MN,voting,incumbent,Ilhan Omar,Democratic,O000173,,2026-11-28
+MN-06,MN,voting,incumbent,Tom Emmer,Republican,E000294,,2026-11-28
+MN-07,MN,voting,incumbent,Michelle Fischbach,Republican,F000470,,2026-11-28
+MN-08,MN,voting,incumbent,Pete Stauber,Republican,S001212,,2026-11-28
+MO-01,MO,voting,incumbent,Wesley Bell,Democratic,B001324,,2026-11-28
+MO-02,MO,voting,incumbent,Ann Wagner,Republican,W000812,,2026-11-28
+MO-03,MO,voting,incumbent,"Robert F. Onder, Jr.",Republican,O000177,,2026-11-28
+MO-04,MO,voting,incumbent,Mark Alford,Republican,A000379,,2026-11-28
+MO-05,MO,voting,incumbent,Emanuel Cleaver,Democratic,C001061,,2026-11-28
+MO-06,MO,voting,incumbent,Sam Graves,Republican,G000546,,2026-11-28
+MO-07,MO,voting,incumbent,Eric Burlison,Republican,B001316,,2026-11-28
+MO-08,MO,voting,incumbent,Jason Smith,Republican,S001195,,2026-11-28
+MP-00,MP,nonvoting,incumbent,Kimberlyn King-Hinds,Republican,K000404,,2026-11-28
+MS-01,MS,voting,incumbent,Trent Kelly,Republican,K000388,,2026-11-28
+MS-02,MS,voting,incumbent,Bennie G. Thompson,Democratic,T000193,,2026-11-28
+MS-03,MS,voting,incumbent,Michael Guest,Republican,G000591,,2026-11-28
+MS-04,MS,voting,incumbent,Mike Ezell,Republican,E000235,,2026-11-28
+MT-01,MT,voting,incumbent,Ryan K. Zinke,Republican,Z000018,,2026-11-28
+MT-02,MT,voting,incumbent,Troy Downing,Republican,D000634,,2026-11-28
+NC-01,NC,voting,incumbent,Donald G. Davis,Democratic,D000230,,2026-11-28
+NC-02,NC,voting,incumbent,Deborah K. Ross,Democratic,R000305,,2026-11-28
+NC-03,NC,voting,incumbent,Gregory F. Murphy,Republican,M001210,,2026-11-28
+NC-04,NC,voting,incumbent,Valerie P. Foushee,Democratic,F000477,,2026-11-28
+NC-05,NC,voting,incumbent,Virginia Foxx,Republican,F000450,,2026-11-28
+NC-06,NC,voting,incumbent,Addison P. McDowell,Republican,M001240,,2026-11-28
+NC-07,NC,voting,incumbent,David Rouzer,Republican,R000603,,2026-11-28
+NC-08,NC,voting,incumbent,Mark Harris,Republican,H001102,,2026-11-28
+NC-09,NC,voting,incumbent,Richard Hudson,Republican,H001067,,2026-11-28
+NC-10,NC,voting,incumbent,Pat Harrigan,Republican,H001101,,2026-11-28
+NC-11,NC,voting,incumbent,Chuck Edwards,Republican,E000246,,2026-11-28
+NC-12,NC,voting,incumbent,Alma S. Adams,Democratic,A000370,,2026-11-28
+NC-13,NC,voting,incumbent,Brad Knott,Republican,K000405,,2026-11-28
+NC-14,NC,voting,incumbent,Tim Moore,Republican,M001236,,2026-11-28
+ND-00,ND,voting,incumbent,Julie Fedorchak,Republican,F000482,,2026-11-28
+NE-01,NE,voting,incumbent,Mike Flood,Republican,F000474,,2026-11-28
+NE-02,NE,voting,incumbent,Don Bacon,Republican,B001298,,2026-11-28
+NE-03,NE,voting,incumbent,Adrian Smith,Republican,S001172,,2026-11-28
+NH-01,NH,voting,incumbent,Chris Pappas,Democratic,P000614,,2026-11-28
+NH-02,NH,voting,incumbent,Maggie Goodlander,Democratic,G000604,,2026-11-28
+NJ-01,NJ,voting,incumbent,Donald Norcross,Democratic,N000188,,2026-11-28
+NJ-02,NJ,voting,incumbent,Jefferson Van Drew,Republican,V000133,,2026-11-28
+NJ-03,NJ,voting,incumbent,"Herbert C. Conaway, Jr.",Democratic,C001136,,2026-11-28
+NJ-04,NJ,voting,incumbent,Christopher H. Smith,Republican,S000522,,2026-11-28
+NJ-05,NJ,voting,incumbent,Josh Gottheimer,Democratic,G000583,,2026-11-28
+NJ-06,NJ,voting,incumbent,"Frank Pallone, Jr.",Democratic,P000034,,2026-11-28
+NJ-07,NJ,voting,incumbent,"Thomas H. Kean, Jr.",Republican,K000398,,2026-11-28
+NJ-08,NJ,voting,incumbent,Robert Menendez,Democratic,M001226,,2026-11-28
+NJ-09,NJ,voting,incumbent,Nellie Pou,Democratic,P000621,,2026-11-28
+NJ-10,NJ,voting,incumbent,LaMonica McIver,Democratic,M001229,,2026-11-28
+NJ-11,NJ,voting,incumbent,Analilia Mejia,Democratic,M001246,,2026-11-28
+NJ-12,NJ,voting,incumbent,Bonnie Watson Coleman,Democratic,W000822,,2026-11-28
+NM-01,NM,voting,incumbent,Melanie A. Stansbury,Democratic,S001218,,2026-11-28
+NM-02,NM,voting,incumbent,Gabe Vasquez,Democratic,V000136,,2026-11-28
+NM-03,NM,voting,incumbent,Teresa Leger Fernandez,Democratic,L000273,,2026-11-28
+NV-01,NV,voting,incumbent,Dina Titus,Democratic,T000468,,2026-11-28
+NV-02,NV,voting,incumbent,Mark E. Amodei,Republican,A000369,,2026-11-28
+NV-03,NV,voting,incumbent,Susie Lee,Democratic,L000590,,2026-11-28
+NV-04,NV,voting,incumbent,Steven Horsford,Democratic,H001066,,2026-11-28
+NY-01,NY,voting,incumbent,Nick LaLota,Republican,L000598,,2026-11-28
+NY-02,NY,voting,incumbent,Andrew R. Garbarino,Republican,G000597,,2026-11-28
+NY-03,NY,voting,incumbent,Thomas R. Suozzi,Democratic,S001201,,2026-11-28
+NY-04,NY,voting,incumbent,Laura Gillen,Democratic,G000602,,2026-11-28
+NY-05,NY,voting,incumbent,Gregory W. Meeks,Democratic,M001137,,2026-11-28
+NY-06,NY,voting,incumbent,Grace Meng,Democratic,M001188,,2026-11-28
+NY-07,NY,voting,incumbent,Nydia M. Velázquez,Democratic,V000081,,2026-11-28
+NY-08,NY,voting,incumbent,Hakeem S. Jeffries,Democratic,J000294,,2026-11-28
+NY-09,NY,voting,incumbent,Yvette D. Clarke,Democratic,C001067,,2026-11-28
+NY-10,NY,voting,incumbent,Daniel S. Goldman,Democratic,G000599,,2026-11-28
+NY-11,NY,voting,incumbent,Nicole Malliotakis,Republican,M000317,,2026-11-28
+NY-12,NY,voting,incumbent,Jerrold Nadler,Democratic,N000002,,2026-11-28
+NY-13,NY,voting,incumbent,Adriano Espaillat,Democratic,E000297,,2026-11-28
+NY-14,NY,voting,incumbent,Alexandria Ocasio-Cortez,Democratic,O000172,,2026-11-28
+NY-15,NY,voting,incumbent,Ritchie Torres,Democratic,T000486,,2026-11-28
+NY-16,NY,voting,incumbent,George Latimer,Democratic,L000606,,2026-11-28
+NY-17,NY,voting,incumbent,Michael Lawler,Republican,L000599,,2026-11-28
+NY-18,NY,voting,incumbent,Patrick Ryan,Democratic,R000579,,2026-11-28
+NY-19,NY,voting,incumbent,Josh Riley,Democratic,R000622,,2026-11-28
+NY-20,NY,voting,incumbent,Paul Tonko,Democratic,T000469,,2026-11-28
+NY-21,NY,voting,incumbent,Elise M. Stefanik,Republican,S001196,,2026-11-28
+NY-22,NY,voting,incumbent,John W. Mannion,Democratic,M001231,,2026-11-28
+NY-23,NY,voting,incumbent,Nicholas A. Langworthy,Republican,L000600,,2026-11-28
+NY-24,NY,voting,incumbent,Claudia Tenney,Republican,T000478,,2026-11-28
+NY-25,NY,voting,incumbent,Joseph D. Morelle,Democratic,M001206,,2026-11-28
+NY-26,NY,voting,incumbent,Timothy M. Kennedy,Democratic,K000402,,2026-11-28
+OH-01,OH,voting,incumbent,Greg Landsman,Democratic,L000601,,2026-11-28
+OH-02,OH,voting,incumbent,David J. Taylor,Republican,T000490,,2026-11-28
+OH-03,OH,voting,incumbent,Joyce Beatty,Democratic,B001281,,2026-11-28
+OH-04,OH,voting,incumbent,Jim Jordan,Republican,J000289,,2026-11-28
+OH-05,OH,voting,incumbent,Robert E. Latta,Republican,L000566,,2026-11-28
+OH-06,OH,voting,incumbent,Michael A. Rulli,Republican,R000619,,2026-11-28
+OH-07,OH,voting,incumbent,Max L. Miller,Republican,M001222,,2026-11-28
+OH-08,OH,voting,incumbent,Warren Davidson,Republican,D000626,,2026-11-28
+OH-09,OH,voting,incumbent,Marcy Kaptur,Democratic,K000009,,2026-11-28
+OH-10,OH,voting,incumbent,Michael R. Turner,Republican,T000463,,2026-11-28
+OH-11,OH,voting,incumbent,Shontel M. Brown,Democratic,B001313,,2026-11-28
+OH-12,OH,voting,incumbent,Troy Balderson,Republican,B001306,,2026-11-28
+OH-13,OH,voting,incumbent,Emilia Strong Sykes,Democratic,S001223,,2026-11-28
+OH-14,OH,voting,incumbent,David P. Joyce,Republican,J000295,,2026-11-28
+OH-15,OH,voting,incumbent,Mike Carey,Republican,C001126,,2026-11-28
+OK-01,OK,voting,incumbent,Kevin Hern,Republican,H001082,,2026-11-28
+OK-02,OK,voting,incumbent,Josh Brecheen,Republican,B001317,,2026-11-28
+OK-03,OK,voting,incumbent,Frank D. Lucas,Republican,L000491,,2026-11-28
+OK-04,OK,voting,incumbent,Tom Cole,Republican,C001053,,2026-11-28
+OK-05,OK,voting,incumbent,Stephanie I. Bice,Republican,B000740,,2026-11-28
+OR-01,OR,voting,incumbent,Suzanne Bonamici,Democratic,B001278,,2026-11-28
+OR-02,OR,voting,incumbent,Cliff Bentz,Republican,B000668,,2026-11-28
+OR-03,OR,voting,incumbent,Maxine Dexter,Democratic,D000635,,2026-11-28
+OR-04,OR,voting,incumbent,Val T. Hoyle,Democratic,H001094,,2026-11-28
+OR-05,OR,voting,incumbent,Janelle S. Bynum,Democratic,B001326,,2026-11-28
+OR-06,OR,voting,incumbent,Andrea Salinas,Democratic,S001226,,2026-11-28
+PA-01,PA,voting,incumbent,Brian K. Fitzpatrick,Republican,F000466,,2026-11-28
+PA-02,PA,voting,incumbent,Brendan F. Boyle,Democratic,B001296,,2026-11-28
+PA-03,PA,voting,incumbent,Dwight Evans,Democratic,E000296,,2026-11-28
+PA-04,PA,voting,incumbent,Madeleine Dean,Democratic,D000631,,2026-11-28
+PA-05,PA,voting,incumbent,Mary Gay Scanlon,Democratic,S001205,,2026-11-28
+PA-06,PA,voting,incumbent,Chrissy Houlahan,Democratic,H001085,,2026-11-28
+PA-07,PA,voting,incumbent,Ryan Mackenzie,Republican,M001230,,2026-11-28
+PA-08,PA,voting,incumbent,"Robert P. Bresnahan, Jr.",Republican,B001327,,2026-11-28
+PA-09,PA,voting,incumbent,Daniel Meuser,Republican,M001204,,2026-11-28
+PA-10,PA,voting,incumbent,Scott Perry,Republican,P000605,,2026-11-28
+PA-11,PA,voting,incumbent,Lloyd Smucker,Republican,S001199,,2026-11-28
+PA-12,PA,voting,incumbent,Summer L. Lee,Democratic,L000602,,2026-11-28
+PA-13,PA,voting,incumbent,John Joyce,Republican,J000302,,2026-11-28
+PA-14,PA,voting,incumbent,Guy Reschenthaler,Republican,R000610,,2026-11-28
+PA-15,PA,voting,incumbent,Glenn Thompson,Republican,T000467,,2026-11-28
+PA-16,PA,voting,incumbent,Mike Kelly,Republican,K000376,,2026-11-28
+PA-17,PA,voting,incumbent,Christopher R. Deluzio,Democratic,D000530,,2026-11-28
+PR-00,PR,nonvoting,incumbent,Pablo José Hernández,Democratic,H001103,,2026-11-28
+RI-01,RI,voting,incumbent,Gabe Amo,Democratic,A000380,,2026-11-28
+RI-02,RI,voting,incumbent,Seth Magaziner,Democratic,M001223,,2026-11-28
+SC-01,SC,voting,incumbent,Nancy Mace,Republican,M000194,,2026-11-28
+SC-02,SC,voting,incumbent,Joe Wilson,Republican,W000795,,2026-11-28
+SC-03,SC,voting,incumbent,Sheri Biggs,Republican,B001325,,2026-11-28
+SC-04,SC,voting,incumbent,William R. Timmons IV,Republican,T000480,,2026-11-28
+SC-05,SC,voting,incumbent,Ralph Norman,Republican,N000190,,2026-11-28
+SC-06,SC,voting,incumbent,James E. Clyburn,Democratic,C000537,,2026-11-28
+SC-07,SC,voting,incumbent,Russell Fry,Republican,F000478,,2026-11-28
+SD-00,SD,voting,incumbent,Dusty Johnson,Republican,J000301,,2026-11-28
+TN-01,TN,voting,incumbent,Diana Harshbarger,Republican,H001086,,2026-11-28
+TN-02,TN,voting,incumbent,Tim Burchett,Republican,B001309,,2026-11-28
+TN-03,TN,voting,incumbent,"Charles J. ""Chuck"" Fleischmann",Republican,F000459,,2026-11-28
+TN-04,TN,voting,incumbent,Scott DesJarlais,Republican,D000616,,2026-11-28
+TN-05,TN,voting,incumbent,Andrew Ogles,Republican,O000175,,2026-11-28
+TN-06,TN,voting,incumbent,John W. Rose,Republican,R000612,,2026-11-28
+TN-07,TN,voting,incumbent,Matt Van Epps,Republican,V000139,,2026-11-28
+TN-08,TN,voting,incumbent,David Kustoff,Republican,K000392,,2026-11-28
+TN-09,TN,voting,incumbent,Steve Cohen,Democratic,C001068,,2026-11-28
+TX-01,TX,voting,incumbent,Nathaniel Moran,Republican,M001224,,2026-11-28
+TX-02,TX,voting,incumbent,Dan Crenshaw,Republican,C001120,,2026-11-28
+TX-03,TX,voting,incumbent,Keith Self,Republican,S001224,,2026-11-28
+TX-04,TX,voting,incumbent,Pat Fallon,Republican,F000246,,2026-11-28
+TX-05,TX,voting,incumbent,Lance Gooden,Republican,G000589,,2026-11-28
+TX-06,TX,voting,incumbent,Jake Ellzey,Republican,E000071,,2026-11-28
+TX-07,TX,voting,incumbent,Lizzie Fletcher,Democratic,F000468,,2026-11-28
+TX-08,TX,voting,incumbent,Morgan Luttrell,Republican,L000603,,2026-11-28
+TX-09,TX,voting,incumbent,Al Green,Democratic,G000553,,2026-11-28
+TX-10,TX,voting,incumbent,Michael T. McCaul,Republican,M001157,,2026-11-28
+TX-11,TX,voting,incumbent,August Pfluger,Republican,P000048,,2026-11-28
+TX-12,TX,voting,incumbent,Craig A. Goldman,Republican,G000601,,2026-11-28
+TX-13,TX,voting,incumbent,Ronny Jackson,Republican,J000304,,2026-11-28
+TX-14,TX,voting,incumbent,"Randy K. Weber, Sr.",Republican,W000814,,2026-11-28
+TX-15,TX,voting,incumbent,Monica De La Cruz,Republican,D000594,,2026-11-28
+TX-16,TX,voting,incumbent,Veronica Escobar,Democratic,E000299,,2026-11-28
+TX-17,TX,voting,incumbent,Pete Sessions,Republican,S000250,,2026-11-28
+TX-18,TX,voting,incumbent,Christian D. Menefee,Democratic,M001245,,2026-11-28
+TX-19,TX,voting,incumbent,Jodey C. Arrington,Republican,A000375,,2026-11-28
+TX-20,TX,voting,incumbent,Joaquin Castro,Democratic,C001091,,2026-11-28
+TX-21,TX,voting,incumbent,Chip Roy,Republican,R000614,,2026-11-28
+TX-22,TX,voting,incumbent,Troy E. Nehls,Republican,N000026,,2026-11-28
+TX-23,TX,voting,vacant,,,,Seat vacant as of 2026-11-28 (119th Congress). Re-run scripts/sync-officials.mjs after the seat is filled or the next Congress convenes.,2026-11-28
+TX-24,TX,voting,incumbent,Beth Van Duyne,Republican,V000134,,2026-11-28
+TX-25,TX,voting,incumbent,Roger Williams,Republican,W000816,,2026-11-28
+TX-26,TX,voting,incumbent,Brandon Gill,Republican,G000603,,2026-11-28
+TX-27,TX,voting,incumbent,Michael Cloud,Republican,C001115,,2026-11-28
+TX-28,TX,voting,incumbent,Henry Cuellar,Democratic,C001063,,2026-11-28
+TX-29,TX,voting,incumbent,Sylvia R. Garcia,Democratic,G000587,,2026-11-28
+TX-30,TX,voting,incumbent,Jasmine Crockett,Democratic,C001130,,2026-11-28
+TX-31,TX,voting,incumbent,John R. Carter,Republican,C001051,,2026-11-28
+TX-32,TX,voting,incumbent,Julie Johnson,Democratic,J000310,,2026-11-28
+TX-33,TX,voting,incumbent,Marc A. Veasey,Democratic,V000131,,2026-11-28
+TX-34,TX,voting,incumbent,Vicente Gonzalez,Democratic,G000581,,2026-11-28
+TX-35,TX,voting,incumbent,Greg Casar,Democratic,C001131,,2026-11-28
+TX-36,TX,voting,incumbent,Brian Babin,Republican,B001291,,2026-11-28
+TX-37,TX,voting,incumbent,Lloyd Doggett,Democratic,D000399,,2026-11-28
+TX-38,TX,voting,incumbent,Wesley Hunt,Republican,H001095,,2026-11-28
+UT-01,UT,voting,incumbent,Blake D. Moore,Republican,M001213,,2026-11-28
+UT-02,UT,voting,incumbent,Celeste Maloy,Republican,M001228,,2026-11-28
+UT-03,UT,voting,incumbent,Mike Kennedy,Republican,K000403,,2026-11-28
+UT-04,UT,voting,incumbent,Burgess Owens,Republican,O000086,,2026-11-28
+VA-01,VA,voting,incumbent,Robert J. Wittman,Republican,W000804,,2026-11-28
+VA-02,VA,voting,incumbent,Jennifer A. Kiggans,Republican,K000399,,2026-11-28
+VA-03,VA,voting,incumbent,"Robert C. ""Bobby"" Scott",Democratic,S000185,,2026-11-28
+VA-04,VA,voting,incumbent,Jennifer L. McClellan,Democratic,M001227,,2026-11-28
+VA-05,VA,voting,incumbent,John J. McGuire III,Republican,M001239,,2026-11-28
+VA-06,VA,voting,incumbent,Ben Cline,Republican,C001118,,2026-11-28
+VA-07,VA,voting,incumbent,Eugene Simon Vindman,Democratic,V000138,,2026-11-28
+VA-08,VA,voting,incumbent,"Donald S. Beyer, Jr.",Democratic,B001292,,2026-11-28
+VA-09,VA,voting,incumbent,H. Morgan Griffith,Republican,G000568,,2026-11-28
+VA-10,VA,voting,incumbent,Suhas Subramanyam,Democratic,S001230,,2026-11-28
+VA-11,VA,voting,incumbent,James R. Walkinshaw,Democratic,W000831,,2026-11-28
+VI-00,VI,nonvoting,incumbent,Stacey E. Plaskett,Democratic,P000610,,2026-11-28
+VT-00,VT,voting,incumbent,Becca Balint,Democratic,B001318,,2026-11-28
+WA-01,WA,voting,incumbent,Suzan K. DelBene,Democratic,D000617,,2026-11-28
+WA-02,WA,voting,incumbent,Rick Larsen,Democratic,L000560,,2026-11-28
+WA-03,WA,voting,incumbent,Marie Gluesenkamp Perez,Democratic,G000600,,2026-11-28
+WA-04,WA,voting,incumbent,Dan Newhouse,Republican,N000189,,2026-11-28
+WA-05,WA,voting,incumbent,Michael Baumgartner,Republican,B001322,,2026-11-28
+WA-06,WA,voting,incumbent,Emily Randall,Democratic,R000621,,2026-11-28
+WA-07,WA,voting,incumbent,Pramila Jayapal,Democratic,J000298,,2026-11-28
+WA-08,WA,voting,incumbent,Kim Schrier,Democratic,S001216,,2026-11-28
+WA-09,WA,voting,incumbent,Adam Smith,Democratic,S000510,,2026-11-28
+WA-10,WA,voting,incumbent,Marilyn Strickland,Democratic,S001159,,2026-11-28
+WI-01,WI,voting,incumbent,Bryan Steil,Republican,S001213,,2026-11-28
+WI-02,WI,voting,incumbent,Mark Pocan,Democratic,P000607,,2026-11-28
+WI-03,WI,voting,incumbent,Derrick Van Orden,Republican,V000135,,2026-11-28
+WI-04,WI,voting,incumbent,Gwen Moore,Democratic,M001160,,2026-11-28
+WI-05,WI,voting,incumbent,Scott Fitzgerald,Republican,F000471,,2026-11-28
+WI-06,WI,voting,incumbent,Glenn Grothman,Republican,G000576,,2026-11-28
+WI-07,WI,voting,incumbent,Thomas P. Tiffany,Republican,T000165,,2026-11-28
+WI-08,WI,voting,incumbent,Tony Wied,Republican,W000829,,2026-11-28
+WV-01,WV,voting,incumbent,Carol D. Miller,Republican,M001205,,2026-11-28
+WV-02,WV,voting,incumbent,Riley M. Moore,Republican,M001235,,2026-11-28
+WY-00,WY,voting,incumbent,Harriet M. Hageman,Republican,H001096,,2026-11-28

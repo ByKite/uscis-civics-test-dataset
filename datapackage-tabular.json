@@ -1,0 +1,458 @@
+{
+  "profile": "tabular-data-package",
+  "name": "uscis-civics-test-dataset",
+  "title": "USCIS Naturalization Civics Test (2025 & 2008), Live U.S. Officials & ZIP-to-District Open Dataset",
+  "version": "2026.12.1",
+  "homepage": "https://github.com/ByKite/uscis-civics-test-dataset",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "USCIS M-1778 (09/25), 2025 Civics Test",
+      "path": "https://www.uscis.gov/sites/default/files/document/questions-and-answers/2025-Civics-Test-128-Questions-and-Answers.pdf"
+    },
+    {
+      "title": "USCIS 2008 Civics Test, rev. 08/21",
+      "path": "https://www.uscis.gov/sites/default/files/document/questions-and-answers/OoC_100_Questions_2008_Civics_Test_V1.pdf"
+    },
+    {
+      "title": "USCIS Reading Vocabulary for the Naturalization Test",
+      "path": "https://www.uscis.gov/sites/default/files/document/questions-and-answers/reading_vocab.txt"
+    },
+    {
+      "title": "USCIS Writing Vocabulary for the Naturalization Test",
+      "path": "https://www.uscis.gov/sites/default/files/document/questions-and-answers/writing_vocab.txt"
+    },
+    {
+      "title": "USCIS Test Updates",
+      "path": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/check-for-test-updates"
+    },
+    {
+      "title": "unitedstates/congress-legislators",
+      "path": "https://github.com/unitedstates/congress-legislators"
+    },
+    {
+      "title": "List of current United States governors",
+      "path": "https://en.wikipedia.org/wiki/List_of_current_United_States_governors"
+    },
+    {
+      "title": "Mayor of the District of Columbia",
+      "path": "https://en.wikipedia.org/wiki/Mayor_of_the_District_of_Columbia"
+    },
+    {
+      "title": "U.S. Census Bureau 2020 ZCTA5 to 119th Congressional District Relationship File",
+      "path": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/cd-sld/tab20_cd11920_zcta520_natl.txt"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "CivicsTutor",
+      "path": "https://civicstutor.com",
+      "role": "maintainer"
+    }
+  ],
+  "resources": [
+    {
+      "name": "n400-interview-vocabulary-csv",
+      "profile": "tabular-data-resource",
+      "path": "data/csv/n400-interview-vocabulary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7860,
+      "hash": "sha256:c82483f7c9a7867e0fd5a97d3992c4b08ee7f6e05b0846addabce90f8f92d523",
+      "schema": {
+        "fields": [
+          {
+            "name": "term",
+            "type": "string"
+          },
+          {
+            "name": "plain_english_definition",
+            "type": "string"
+          },
+          {
+            "name": "interview_context",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "us-officials-federal-csv",
+      "profile": "tabular-data-resource",
+      "path": "data/csv/us-officials-federal.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 758,
+      "hash": "sha256:daa67d775ab01ef00a7c181689fb457ce2513b9e564562597f4857b2705fc358",
+      "schema": {
+        "fields": [
+          {
+            "name": "field",
+            "type": "string"
+          },
+          {
+            "name": "office",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "accepted_answers",
+            "type": "string",
+            "description": "Source answer variants, separated by \" | \" when present."
+          },
+          {
+            "name": "party",
+            "type": "string"
+          },
+          {
+            "name": "term_start",
+            "type": "date"
+          },
+          {
+            "name": "term_end",
+            "type": "date"
+          },
+          {
+            "name": "as_of_date",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "name": "us-officials-house-csv",
+      "profile": "tabular-data-resource",
+      "path": "data/csv/us-officials-house.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 32206,
+      "hash": "sha256:dd98a6091442195fdd828640ab4fa6f1e77d1a2782f1f3431ad84de2f3a61647",
+      "schema": {
+        "fields": [
+          {
+            "name": "district",
+            "type": "string"
+          },
+          {
+            "name": "state",
+            "type": "string"
+          },
+          {
+            "name": "seat_type",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "party",
+            "type": "string"
+          },
+          {
+            "name": "bioguide_id",
+            "type": "string"
+          },
+          {
+            "name": "vacancy_note",
+            "type": "string"
+          },
+          {
+            "name": "as_of_date",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "name": "us-officials-states-csv",
+      "profile": "tabular-data-resource",
+      "path": "data/csv/us-officials-states.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7018,
+      "hash": "sha256:63bcc47c4e35ec54821f38d95c45a1a8abee45b3eee2dc4f463f92a76e1a0f1a",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_type",
+            "type": "string"
+          },
+          {
+            "name": "capital",
+            "type": "string"
+          },
+          {
+            "name": "governor_or_mayor",
+            "type": "string"
+          },
+          {
+            "name": "governor_party",
+            "type": "string",
+            "description": "Party of the governor, or of the mayor for D.C."
+          },
+          {
+            "name": "senator_1",
+            "type": "string"
+          },
+          {
+            "name": "senator_1_party",
+            "type": "string"
+          },
+          {
+            "name": "senator_2",
+            "type": "string"
+          },
+          {
+            "name": "senator_2_party",
+            "type": "string"
+          },
+          {
+            "name": "house_district_count",
+            "type": "integer",
+            "description": "Number of apportioned voting House districts."
+          },
+          {
+            "name": "delegate",
+            "type": "string"
+          },
+          {
+            "name": "uscis_notes",
+            "type": "string",
+            "description": "Jurisdiction-specific answers from the snapshot, separated by \" | \"."
+          },
+          {
+            "name": "as_of_date",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "name": "us-zip-districts-csv",
+      "profile": "tabular-data-resource",
+      "path": "data/csv/us-zip-districts.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 814976,
+      "hash": "sha256:7141bdf4877078d64d63bd1c1c2a969fb750461b6fd1fd1dc9ece7c6fa9ee875",
+      "schema": {
+        "fields": [
+          {
+            "name": "zip",
+            "type": "string",
+            "description": "Five-digit Census ZIP Code Tabulation Area identifier, including leading zeros."
+          },
+          {
+            "name": "districts",
+            "type": "string",
+            "description": "Comma-separated district codes in source overlap order."
+          },
+          {
+            "name": "district_count",
+            "type": "integer"
+          },
+          {
+            "name": "primary_state",
+            "type": "string",
+            "description": "Jurisdiction of the first district in source overlap order."
+          },
+          {
+            "name": "is_split",
+            "type": "boolean"
+          }
+        ]
+      }
+    },
+    {
+      "name": "uscis-2008-100-csv",
+      "profile": "tabular-data-resource",
+      "path": "data/csv/uscis-2008-100.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 17888,
+      "hash": "sha256:99501cb5ed2d3af921220c844857e8efa80e587b8e20202f532e2bfb01c7bb29",
+      "schema": {
+        "fields": [
+          {
+            "name": "number",
+            "type": "integer"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "subcategory",
+            "type": "string"
+          },
+          {
+            "name": "question",
+            "type": "string"
+          },
+          {
+            "name": "accepted_answers",
+            "type": "string",
+            "description": "Source answer variants, separated by \" | \" when present."
+          },
+          {
+            "name": "is_65_20_exempt",
+            "type": "boolean"
+          },
+          {
+            "name": "dynamic_field",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "uscis-2025-128-csv",
+      "profile": "tabular-data-resource",
+      "path": "data/csv/uscis-2025-128.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 26854,
+      "hash": "sha256:3f1ea29092a2221b5eef5bb391215619190047c98227125322d626a43b785fd3",
+      "schema": {
+        "fields": [
+          {
+            "name": "number",
+            "type": "integer"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "subcategory",
+            "type": "string"
+          },
+          {
+            "name": "question",
+            "type": "string"
+          },
+          {
+            "name": "accepted_answers",
+            "type": "string",
+            "description": "Source answer variants, separated by \" | \" when present."
+          },
+          {
+            "name": "is_65_20_exempt",
+            "type": "boolean"
+          },
+          {
+            "name": "dynamic_field",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "uscis-reading-vocab-csv",
+      "profile": "tabular-data-resource",
+      "path": "data/csv/uscis-reading-vocab.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1219,
+      "hash": "sha256:18674bdecce058ba27bf0312bee07e69baec5c80cfe3937d656d046b9f7d9752",
+      "schema": {
+        "fields": [
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "word",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "uscis-rw-sentences-csv",
+      "profile": "tabular-data-resource",
+      "path": "data/csv/uscis-rw-sentences.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 6091,
+      "hash": "sha256:ee17bbd099b7c9aa1874667e3d66ec5fc2f54dee93120ed0d979547a5f254a4f",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "topic",
+            "type": "string"
+          },
+          {
+            "name": "reading_sentence",
+            "type": "string"
+          },
+          {
+            "name": "writing_sentence",
+            "type": "string"
+          },
+          {
+            "name": "focus_words",
+            "type": "string",
+            "description": "Vocabulary entries separated by \" | \"."
+          }
+        ]
+      }
+    },
+    {
+      "name": "uscis-writing-vocab-csv",
+      "profile": "tabular-data-resource",
+      "path": "data/csv/uscis-writing-vocab.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1410,
+      "hash": "sha256:082a1e35616646e72c436622967038c325482e61b16713b6c00a3b0fa4bea26d",
+      "schema": {
+        "fields": [
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "word",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

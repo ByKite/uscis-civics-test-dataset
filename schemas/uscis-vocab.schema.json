@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Naturalization reading, writing and Form N-400 study vocabulary",
+  "type": "object",
+  "required": ["retrievedAt", "readingVocabulary", "writingVocabulary", "n400HaveYouEverVocabulary"],
+  "additionalProperties": false,
+  "properties": {
+    "retrievedAt": { "type": "string", "format": "date-time" },
+    "readingVocabulary": { "$ref": "#/$defs/vocabulary" },
+    "writingVocabulary": { "$ref": "#/$defs/vocabulary" },
+    "n400HaveYouEverVocabulary": {
+      "type": "object",
+      "required": ["sourceType", "officialFormReference", "copyrightNote", "totalTerms", "terms"],
+      "properties": {
+        "sourceType": { "const": "original_study_companion" },
+        "officialFormReference": { "type": "string", "format": "uri" },
+        "copyrightNote": { "type": "string", "minLength": 1 },
+        "totalTerms": { "type": "integer", "minimum": 1 },
+        "terms": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["term", "category", "partOfSpeech", "plainEnglishDefinition", "interviewContext"],
+            "properties": {
+              "term": { "type": "string", "minLength": 1 },
+              "category": { "type": "string", "minLength": 1 },
+              "partOfSpeech": { "type": "string", "minLength": 1 },
+              "plainEnglishDefinition": { "type": "string", "minLength": 1 },
+              "interviewContext": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "vocabulary": {
+      "type": "object",
+      "required": ["title", "revision", "totalEntries", "categories", "officialSourceUrl", "officialPdfUrl"],
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "revision": { "type": "string", "minLength": 1 },
+        "totalEntries": { "type": "integer", "minimum": 1 },
+        "categories": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["category", "words"],
+            "properties": {
+              "category": { "type": "string", "minLength": 1 },
+              "words": {
+                "type": "array",
+                "minItems": 1,
+                "items": { "type": "string", "minLength": 1 }
+              }
+            }
+          }
+        },
+        "officialSourceUrl": { "type": "string", "format": "uri" },
+        "officialPdfUrl": { "type": "string", "format": "uri" }
+      }
+    }
+  }
+}

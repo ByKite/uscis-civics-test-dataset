@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "USCIS civics test question bank",
+  "type": "object",
+  "required": ["version", "officialSourceUrl", "officialUpdatesUrl", "retrievedAt", "totalQuestions", "questions"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "enum": ["2008", "2025"] },
+    "revision": { "type": "string", "minLength": 1 },
+    "applicableFilingRule": { "type": "string", "minLength": 1 },
+    "formNumber": { "type": "string", "minLength": 1 },
+    "effectiveDate": { "type": "string", "format": "date" },
+    "officialSourceUrl": { "type": "string", "format": "uri" },
+    "officialUpdatesUrl": { "type": "string", "format": "uri" },
+    "retrievedAt": { "type": "string", "format": "date-time" },
+    "totalQuestions": { "type": "integer" },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["number", "category", "subcategory", "question", "acceptedAnswers", "is6520Exempt", "dynamicField"],
+        "additionalProperties": false,
+        "properties": {
+          "number": { "type": "integer", "minimum": 1 },
+          "category": { "type": "string", "minLength": 1 },
+          "subcategory": { "type": "string", "minLength": 1 },
+          "question": { "type": "string", "minLength": 1 },
+          "acceptedAnswers": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "is6520Exempt": { "type": "boolean" },
+          "dynamicField": {
+            "enum": [
+              null, "president", "vice_president", "speaker_of_house", "chief_justice",
+              "governor", "us_senators", "us_representative", "state_capital", "president_party"
+            ]
+          },
+          "officialNote": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  },
+  "if": { "properties": { "version": { "const": "2008" } } },
+  "then": {
+    "required": ["revision", "applicableFilingRule"],
+    "properties": {
+      "totalQuestions": { "const": 100 },
+      "questions": { "minItems": 100, "maxItems": 100 }
+    }
+  },
+  "else": {
+    "required": ["formNumber", "effectiveDate"],
+    "properties": {
+      "totalQuestions": { "const": 128 },
+      "questions": { "minItems": 128, "maxItems": 128 }
+    }
+  }
+}
