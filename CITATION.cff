@@ -7,6 +7,17 @@ authors:
     website: "https://civicstutor.com"
 repository-code: "https://github.com/ByKite/uscis-civics-test-dataset"
 url: "https://github.com/ByKite/uscis-civics-test-dataset"
+doi: 10.5281/zenodo.24737426
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24737426
+    description: "Permanent Zenodo archive (v1.0.0)"
+  - type: url
+    value: "https://huggingface.co/datasets/bykite/uscis-civics-test-dataset"
+    description: "Hugging Face Datasets mirror"
+  - type: url
+    value: "https://www.kaggle.com/datasets/kitebird/uscis-civics-test-dataset-2025-and-2008-zips"
+    description: "Kaggle Datasets mirror"
 version: "2026.12.1"
 date-released: "2026-12-01"
 license: CC0-1.0

@@ -1,6 +1,9 @@
 # USCIS Naturalization Civics Test (2025 & 2008), Live U.S. Officials & ZIP-to-District Open Dataset
 
 [![Validate dataset](https://github.com/ByKite/uscis-civics-test-dataset/actions/workflows/validate.yml/badge.svg)](https://github.com/ByKite/uscis-civics-test-dataset/actions/workflows/validate.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24737426.svg)](https://doi.org/10.5281/zenodo.24737426)
+[![Hugging Face Dataset](https://img.shields.io/badge/Hugging_Face-Dataset-FFD21E.svg)](https://huggingface.co/datasets/bykite/uscis-civics-test-dataset)
+[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Dataset-20BEFF.svg)](https://www.kaggle.com/datasets/kitebird/uscis-civics-test-dataset-2025-and-2008-zips)
 [![Data License: CC0-1.0](https://img.shields.io/badge/Data_License-CC0--1.0-lightgrey.svg)](./LICENSE)
 [![Code License: MIT](https://img.shields.io/badge/Code_License-MIT-blue.svg)](./LICENSE)
 
@@ -48,6 +51,11 @@ All tables are distributed in **JSON**, **RFC 4180 CSV**, and **JSONL**, accompa
 | [`data/jsonl/uscis-rw-sentences.jsonl`](./data/jsonl/uscis-rw-sentences.jsonl) | JSONL | 50 | One JSON object per reading/writing sentence pair |
 
 Machine-readable manifests: [`datapackage.json`](./datapackage.json) (all 19 resources), [`datapackage-tabular.json`](./datapackage-tabular.json) (Frictionless Tabular Data Package for the 10 CSV tables), [`SHA256SUMS.txt`](./SHA256SUMS.txt), and [`CITATION.cff`](./CITATION.cff).
+
+### Permanent Archive & Public Mirrors
+- **Zenodo (Permanent CERN Archive & DOI)**: [`10.5281/zenodo.24737426`](https://doi.org/10.5281/zenodo.24737426) ([record page](https://zenodo.org/records/24737426))
+- **Hugging Face Datasets**: [`bykite/uscis-civics-test-dataset`](https://huggingface.co/datasets/bykite/uscis-civics-test-dataset)
+- **Kaggle Datasets**: [`kitebird/uscis-civics-test-dataset-2025-and-2008-zips`](https://www.kaggle.com/datasets/kitebird/uscis-civics-test-dataset-2025-and-2008-zips)
 
 ---
 
