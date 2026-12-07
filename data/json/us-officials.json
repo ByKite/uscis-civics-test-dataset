@@ -1,14 +1,14 @@
 {
-  "asOfDate": "2026-11-28",
-  "retrievedAt": "2026-11-28T11:25:27Z",
+  "asOfDate": "2026-12-07",
+  "retrievedAt": "2026-12-07T17:40:36Z",
   "congressNumber": 119,
-  "congressSessionNote": "Incumbent federal, state, D.C., and territorial officials serving as of 2026-11-28 (119th U.S. Congress). Note: Candidates elected in the Nov 3, 2026 general election take office on their constitutional inauguration dates (Dec 7, 2026 for Alaska & Hawaii governors; Jan 2, 2027 for D.C. Mayor; Jan 3, 2027 for the 120th U.S. Congress and incoming Speaker of the House; Jan 2027 for newly elected state governors). Re-run scripts/sync-officials.mjs after each transition date.",
+  "congressSessionNote": "Incumbent federal, state, D.C., and territorial officials serving as of 2026-12-07 (119th U.S. Congress). Note: Candidates elected in the Nov 3, 2026 general election take office on their constitutional inauguration dates (Dec 7, 2026 for Alaska & Hawaii governors; Jan 2, 2027 for D.C. Mayor; Jan 3, 2027 for the 120th U.S. Congress and incoming Speaker of the House; Jan 2027 for newly elected state governors). Re-run scripts/sync-officials.mjs after each transition date.",
   "sources": {
     "congressLegislators": {
       "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
       "repository": "https://github.com/unitedstates/congress-legislators",
-      "commitSha": "2b1fe728159fe5f5e145277794106e800719eb50",
-      "commitDate": "2026-11-22T17:39:11Z"
+      "commitSha": "feb08e19f01fbdb257645874b700e6f5ed24ccec",
+      "commitDate": "2026-12-02T19:22:19Z"
     },
     "executiveBranch": {
       "url": "https://unitedstates.github.io/congress-legislators/executive.json",
@@ -21,8 +21,8 @@
     "stateGovernors": {
       "url": "https://en.wikipedia.org/wiki/List_of_current_United_States_governors",
       "apiUrl": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_current_United_States_governors&prop=wikitext|revid&format=json",
-      "revisionId": 1386029790,
-      "revisionTimestamp": "2026-11-16T13:49:04Z",
+      "revisionId": 1390119132,
+      "revisionTimestamp": "2026-12-07T16:50:40Z",
       "underlyingReference": "National Governors Association (nga.org) Roster"
     }
   },
@@ -163,9 +163,9 @@
       "isState": true,
       "capital": "Juneau",
       "governor": {
-        "name": "Mike Dunleavy",
-        "party": "Republican",
-        "termStart": "2018-12-03"
+        "name": "Jonathan Kreiss-Tomkins",
+        "party": "Democratic",
+        "termStart": "2026-12-07"
       },
       "senators": [
         {
@@ -423,8 +423,8 @@
           "party": "Republican",
           "bioguideId": "M001244",
           "senatorClass": 3,
-          "termStart": "2025-01-21",
-          "termEnd": "2026-11-03"
+          "termStart": "2026-11-04",
+          "termEnd": "2029-01-03"
         }
       ],
       "houseDistrictCount": 28
@@ -1308,7 +1308,7 @@
           "bioguideId": "H001104",
           "senatorClass": 3,
           "termStart": "2025-01-21",
-          "termEnd": "2026-11-03"
+          "termEnd": "2026-12-15"
         }
       ],
       "houseDistrictCount": 15
@@ -1325,13 +1325,13 @@
       },
       "senators": [
         {
-          "name": "Alan Armstrong",
-          "firstName": "Alan",
-          "lastName": "Armstrong",
+          "name": "Kevin Hern",
+          "firstName": "Kevin",
+          "lastName": "Hern",
           "party": "Republican",
-          "bioguideId": "A000383",
+          "bioguideId": "H001082",
           "senatorClass": 2,
-          "termStart": "2026-03-24",
+          "termStart": "2026-11-30",
           "termEnd": "2027-01-03"
         },
         {
@@ -3603,7 +3603,7 @@
       "bioguideId": null,
       "termStart": null,
       "termEnd": null,
-      "vacancyNote": "Seat vacant as of 2026-11-28 (119th Congress). Re-run scripts/sync-officials.mjs after the seat is filled or the next Congress convenes."
+      "vacancyNote": "Seat vacant as of 2026-12-07 (119th Congress). Re-run scripts/sync-officials.mjs after the seat is filled or the next Congress convenes."
     },
     "FL-21": {
       "state": "FL",
@@ -6702,12 +6702,12 @@
       "isAtLarge": false,
       "votingMember": true,
       "status": "incumbent",
-      "name": "Kevin Hern",
-      "firstName": "Kevin",
-      "lastName": "Hern",
+      "name": "Mark Tedford",
+      "firstName": "Mark",
+      "lastName": "Tedford",
       "party": "Republican",
-      "bioguideId": "H001082",
-      "termStart": "2025-01-03",
+      "bioguideId": "T000493",
+      "termStart": "2026-11-30",
       "termEnd": "2027-01-03"
     },
     "OK-02": {
@@ -7744,7 +7744,7 @@
       "bioguideId": null,
       "termStart": null,
       "termEnd": null,
-      "vacancyNote": "Seat vacant as of 2026-11-28 (119th Congress). Re-run scripts/sync-officials.mjs after the seat is filled or the next Congress convenes."
+      "vacancyNote": "Seat vacant as of 2026-12-07 (119th Congress). Re-run scripts/sync-officials.mjs after the seat is filled or the next Congress convenes."
     },
     "TX-24": {
       "state": "TX",

@@ -90,7 +90,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "bytes": 758,
-      "hash": "sha256:daa67d775ab01ef00a7c181689fb457ce2513b9e564562597f4857b2705fc358",
+      "hash": "sha256:c28fabe0faa78a6c79886bd0d159775837b7d99dd17af3341c12fb13c4fa7239",
       "schema": {
         "fields": [
           {
@@ -136,8 +136,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 32206,
-      "hash": "sha256:dd98a6091442195fdd828640ab4fa6f1e77d1a2782f1f3431ad84de2f3a61647",
+      "bytes": 32208,
+      "hash": "sha256:ec0d806f2fec2755139730d0f90ba3a7257478a275462d447dbf50770796a915",
       "schema": {
         "fields": [
           {
@@ -186,8 +186,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 7018,
-      "hash": "sha256:63bcc47c4e35ec54821f38d95c45a1a8abee45b3eee2dc4f463f92a76e1a0f1a",
+      "bytes": 7024,
+      "hash": "sha256:da6b35feec23ea17f8d6e28759795a2219a072520164983c1c4f8f57f04ac2ef",
       "schema": {
         "fields": [
           {
@@ -461,8 +461,8 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 228535,
-      "hash": "sha256:8602c0cabf1dc9added9e1f7b00363f81df088bf1b2e7808325cbe8a998bb821"
+      "bytes": 228541,
+      "hash": "sha256:69f7d02eafc37e128ed71417208a7216dffb78bed5f0640da4e668450e2b27de"
     },
     {
       "name": "us-zip-districts-json",
