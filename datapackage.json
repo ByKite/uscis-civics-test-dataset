@@ -90,7 +90,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "bytes": 758,
-      "hash": "sha256:f37c9c5e41d2a5725e1a06a730398d6966d31bf99cdc8fc772d1dbe35f72f572",
+      "hash": "sha256:6d2588fe43db61a6ed4c9ab5735d6ebde73e445c45d8a07de59f915fdf8ba4f5",
       "schema": {
         "fields": [
           {
@@ -137,7 +137,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "bytes": 32208,
-      "hash": "sha256:a03b8dadfcddcc6a40d63758b2dd9936a3eebad6d389246b24636a887a6dd1f8",
+      "hash": "sha256:50f38d504e53ad8ce3ad03892c6b5344408e4a0c68b145f484d679cff44346ab",
       "schema": {
         "fields": [
           {
@@ -187,7 +187,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "bytes": 7024,
-      "hash": "sha256:98fd53c248652115c33354119e78324970dbaaf379fc7eba401401be14cce288",
+      "hash": "sha256:dcd23a492e98db1e97ec50a52cfd1d2d7d5ba2e8bde859bf4aa5d2f7338984e9",
       "schema": {
         "fields": [
           {
@@ -462,7 +462,7 @@
       "mediatype": "application/json",
       "encoding": "utf-8",
       "bytes": 228541,
-      "hash": "sha256:131a48ec22861cc6142908ede0c5001ba51be6ca5449ffd92f624e93ba618e18"
+      "hash": "sha256:7e9820cdaa0c0350ba6b0d0cc4089b7d9cf8a06010a299413d4ffc2eb596040d"
     },
     {
       "name": "us-zip-districts-json",

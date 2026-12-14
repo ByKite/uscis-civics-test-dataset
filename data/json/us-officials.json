@@ -1,8 +1,8 @@
 {
-  "asOfDate": "2026-12-13",
-  "retrievedAt": "2026-12-13T09:08:18Z",
+  "asOfDate": "2026-12-14",
+  "retrievedAt": "2026-12-14T23:39:15Z",
   "congressNumber": 119,
-  "congressSessionNote": "Incumbent federal, state, D.C., and territorial officials serving as of 2026-12-13 (119th U.S. Congress). Note: Candidates elected in the Nov 3, 2026 general election take office on their constitutional inauguration dates (Dec 7, 2026 for Alaska & Hawaii governors; Jan 2, 2027 for D.C. Mayor; Jan 3, 2027 for the 120th U.S. Congress and incoming Speaker of the House; Jan 2027 for newly elected state governors). Re-run scripts/sync-officials.mjs after each transition date.",
+  "congressSessionNote": "Incumbent federal, state, D.C., and territorial officials serving as of 2026-12-14 (119th U.S. Congress). Note: Candidates elected in the Nov 3, 2026 general election take office on their constitutional inauguration dates (Dec 7, 2026 for Alaska & Hawaii governors; Jan 2, 2027 for D.C. Mayor; Jan 3, 2027 for the 120th U.S. Congress and incoming Speaker of the House; Jan 2027 for newly elected state governors). Re-run scripts/sync-officials.mjs after each transition date.",
   "sources": {
     "congressLegislators": {
       "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
@@ -21,8 +21,8 @@
     "stateGovernors": {
       "url": "https://en.wikipedia.org/wiki/List_of_current_United_States_governors",
       "apiUrl": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_current_United_States_governors&prop=wikitext|revid&format=json",
-      "revisionId": 1390601615,
-      "revisionTimestamp": "2026-12-10T04:05:12Z",
+      "revisionId": 1391305956,
+      "revisionTimestamp": "2026-12-13T14:24:12Z",
       "underlyingReference": "National Governors Association (nga.org) Roster"
     }
   },
@@ -3603,7 +3603,7 @@
       "bioguideId": null,
       "termStart": null,
       "termEnd": null,
-      "vacancyNote": "Seat vacant as of 2026-12-13 (119th Congress). Re-run scripts/sync-officials.mjs after the seat is filled or the next Congress convenes."
+      "vacancyNote": "Seat vacant as of 2026-12-14 (119th Congress). Re-run scripts/sync-officials.mjs after the seat is filled or the next Congress convenes."
     },
     "FL-21": {
       "state": "FL",
@@ -7744,7 +7744,7 @@
       "bioguideId": null,
       "termStart": null,
       "termEnd": null,
-      "vacancyNote": "Seat vacant as of 2026-12-13 (119th Congress). Re-run scripts/sync-officials.mjs after the seat is filled or the next Congress convenes."
+      "vacancyNote": "Seat vacant as of 2026-12-14 (119th Congress). Re-run scripts/sync-officials.mjs after the seat is filled or the next Congress convenes."
     },
     "TX-24": {
       "state": "TX",
