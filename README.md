@@ -137,7 +137,11 @@ npm run sync:zips      # Rebuild data/json/us-zip-districts.json from Census ZCT
 Maintained by the open-data contributors behind [CivicsTutor](https://civicstutor.com). This dataset powers the free, ad-free web reference tools and offline study guides on `civicstutor.com`:
 
 - [2025 & 2008 Interactive Practice Test](https://civicstutor.com/en/citizenship-practice-test)
+- [2025 USCIS Civics Test (128 Questions)](https://civicstutor.com/en/2025-civics-test-128-questions)
+- [2008 USCIS Civics Test (100 Questions)](https://civicstutor.com/en/2008-civics-test-100-questions)
+- [65/20 Exemption Study Guide & Questions](https://civicstutor.com/en/65-20-exemption)
 - [Current U.S. Officials Answers Table](https://civicstutor.com/en/current-us-officials-answers)
 - [5-Digit ZIP Representative & Officials Lookup](https://civicstutor.com/en/who-is-my-representative)
 - [50 Reading & Writing Practice Sentences](https://civicstutor.com/en/reading-writing-practice-sentences)
 - [2025 vs. 2008 Civics Test Comparison](https://civicstutor.com/en/2025-vs-2008-civics-test)
+- [Resources for Educators & Libraries](https://civicstutor.com/for-educators)
