@@ -144,4 +144,6 @@ Maintained by the open-data contributors behind [CivicsTutor](https://civicstuto
 - [5-Digit ZIP Representative & Officials Lookup](https://civicstutor.com/en/who-is-my-representative)
 - [50 Reading & Writing Practice Sentences](https://civicstutor.com/en/reading-writing-practice-sentences)
 - [2025 vs. 2008 Civics Test Comparison](https://civicstutor.com/en/2025-vs-2008-civics-test)
-- [Resources for Educators & Libraries](https://civicstutor.com/for-educators)
+- [2027 Congress & Governor Official Answer Changes Tracker](https://civicstutor.com/en/2027-civics-test-official-changes)
+- [7 Free Printable CC0 PDFs & Embeddable Widgets for Libraries and ESL Classes](https://civicstutor.com/for-educators)
+- [CivicsTutor on Google Play (Android)](https://play.google.com/store/apps/details?id=blog.thecode.civicstutor)
