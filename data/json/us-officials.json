@@ -1,14 +1,14 @@
 {
-  "asOfDate": "2026-12-21",
-  "retrievedAt": "2026-12-21T13:39:01Z",
+  "asOfDate": "2026-12-28",
+  "retrievedAt": "2026-12-28T14:55:49Z",
   "congressNumber": 119,
-  "congressSessionNote": "Incumbent federal, state, D.C., and territorial officials serving as of 2026-12-21 (119th U.S. Congress). Note: Candidates elected in the Nov 3, 2026 general election take office on their constitutional inauguration dates (Dec 7, 2026 for Alaska & Hawaii governors; Jan 2, 2027 for D.C. Mayor; Jan 3, 2027 for the 120th U.S. Congress and incoming Speaker of the House; Jan 2027 for newly elected state governors). Re-run scripts/sync-officials.mjs after each transition date.",
+  "congressSessionNote": "Incumbent federal, state, D.C., and territorial officials serving as of 2026-12-28 (119th U.S. Congress). Note: Candidates elected in the Nov 3, 2026 general election take office on their constitutional inauguration dates (Dec 7, 2026 for Alaska & Hawaii governors; Jan 2, 2027 for D.C. Mayor; Jan 3, 2027 for the 120th U.S. Congress and incoming Speaker of the House; Jan 2027 for newly elected state governors). Re-run scripts/sync-officials.mjs after each transition date.",
   "sources": {
     "congressLegislators": {
       "url": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
       "repository": "https://github.com/unitedstates/congress-legislators",
-      "commitSha": "869220c8d07fd1edbe61c100219e636d08aa97a8",
-      "commitDate": "2026-12-17T13:47:27Z"
+      "commitSha": "822fa5b2f30bf037fa50183970fc2438af710650",
+      "commitDate": "2026-12-22T20:33:19Z"
     },
     "executiveBranch": {
       "url": "https://unitedstates.github.io/congress-legislators/executive.json",
@@ -21,8 +21,8 @@
     "stateGovernors": {
       "url": "https://en.wikipedia.org/wiki/List_of_current_United_States_governors",
       "apiUrl": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_current_United_States_governors&prop=wikitext|revid&format=json",
-      "revisionId": 1391819245,
-      "revisionTimestamp": "2026-12-16T04:26:15Z",
+      "revisionId": 1393304370,
+      "revisionTimestamp": "2026-12-25T21:16:16Z",
       "underlyingReference": "National Governors Association (nga.org) Roster"
     }
   },
@@ -64,8 +64,8 @@
     "territories": 5,
     "senators": 100,
     "houseApportionedDistricts": 435,
-    "houseFilledSeats": 433,
-    "houseVacantSeats": 2,
+    "houseFilledSeats": 431,
+    "houseVacantSeats": 4,
     "nonvotingDelegates": 6
   },
   "federal": {
@@ -2815,14 +2815,15 @@
       "districtLabel": "District 34",
       "isAtLarge": false,
       "votingMember": true,
-      "status": "incumbent",
-      "name": "Jimmy Gomez",
-      "firstName": "Jimmy",
-      "lastName": "Gomez",
-      "party": "Democratic",
-      "bioguideId": "G000585",
-      "termStart": "2025-01-03",
-      "termEnd": "2027-01-03"
+      "status": "vacant",
+      "name": null,
+      "firstName": null,
+      "lastName": null,
+      "party": null,
+      "bioguideId": null,
+      "termStart": null,
+      "termEnd": null,
+      "vacancyNote": "Seat vacant as of 2026-12-28 (119th Congress). Re-run scripts/sync-officials.mjs after the seat is filled or the next Congress convenes."
     },
     "CA-35": {
       "state": "CA",
@@ -3145,14 +3146,15 @@
       "districtLabel": "District 4",
       "isAtLarge": false,
       "votingMember": true,
-      "status": "incumbent",
-      "name": "Lauren Boebert",
-      "firstName": "Lauren",
-      "lastName": "Boebert",
-      "party": "Republican",
-      "bioguideId": "B000825",
-      "termStart": "2025-01-03",
-      "termEnd": "2027-01-03"
+      "status": "vacant",
+      "name": null,
+      "firstName": null,
+      "lastName": null,
+      "party": null,
+      "bioguideId": null,
+      "termStart": null,
+      "termEnd": null,
+      "vacancyNote": "Seat vacant as of 2026-12-28 (119th Congress). Re-run scripts/sync-officials.mjs after the seat is filled or the next Congress convenes."
     },
     "CO-05": {
       "state": "CO",
@@ -3603,7 +3605,7 @@
       "bioguideId": null,
       "termStart": null,
       "termEnd": null,
-      "vacancyNote": "Seat vacant as of 2026-12-21 (119th Congress). Re-run scripts/sync-officials.mjs after the seat is filled or the next Congress convenes."
+      "vacancyNote": "Seat vacant as of 2026-12-28 (119th Congress). Re-run scripts/sync-officials.mjs after the seat is filled or the next Congress convenes."
     },
     "FL-21": {
       "state": "FL",
@@ -7744,7 +7746,7 @@
       "bioguideId": null,
       "termStart": null,
       "termEnd": null,
-      "vacancyNote": "Seat vacant as of 2026-12-21 (119th Congress). Re-run scripts/sync-officials.mjs after the seat is filled or the next Congress convenes."
+      "vacancyNote": "Seat vacant as of 2026-12-28 (119th Congress). Re-run scripts/sync-officials.mjs after the seat is filled or the next Congress convenes."
     },
     "TX-24": {
       "state": "TX",
